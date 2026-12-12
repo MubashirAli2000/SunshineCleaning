@@ -1,0 +1,978 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sunshine Cleaning Co. | Local, Reliable Cleaning in Dunlap, IL</title>
+<link href="https://lh3.googleusercontent.com/aida-public/AB6AXuCucz9eXIw3Psevu70kyg3h_wvjTsTDg2efB9CThypiDx9D9CzvGQLKBx2Z7IzbXH0z-ZRA6podnXQqO_RpPBEGES3tvxcEwkZMMi4hQ3uQshpBHtV7Hv1F3slBRtbC3fjlrrExnDLvwx8D48ayCxucChqDba-Hn7aysVKOd-rX16Om4Hk6z_N_oh0OykLW4VuydARnnBIL5e-IopJSdcVNvkU3TYAvskzCzuN4i9mVBClVfKvOTf9nwA" rel="icon" type="image/png">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "navy": "#1B2A41",
+            "deep-navy": "#111C2E",
+            "sunny": "#FDB927",
+            "accent-orange": "#E8691E",
+            "sky-pastel": "#EAF2FB",
+            "alt-light": "#F6F9FC",
+            "body-text": "#4B5565"
+          },
+          fontFamily: {
+            sans: ["Plus Jakarta Sans", "Outfit", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+      color: #4B5565;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .section-heading {
+      font-size: clamp(28px, 3vw, 44px);
+      line-height: 1.15;
+      font-weight: 800;
+    }
+    .hero-viewport {
+      height: 100vh;
+      height: 100svh;
+      overflow: hidden;
+    }
+    .hero-heading-desktop {
+      font-size: clamp(36px, 3.4vw, 54px);
+      line-height: 1.08;
+      font-weight: 800;
+    }
+    .hero-heading-mobile {
+      font-size: clamp(26px, 7.2vw, 44px);
+      line-height: 1.1;
+      font-weight: 800;
+      text-wrap: balance;
+    }
+    .hero-circle-desktop {
+      width: min(72svh, 40vw, 680px);
+      height: min(72svh, 40vw, 680px);
+      margin-bottom: calc(-0.10 * min(72svh, 40vw, 680px));
+    }
+    .hero-circle-mobile {
+      width: min(86vw, 46svh);
+      height: min(86vw, 46svh);
+      margin-bottom: calc(-0.08 * min(86vw, 46svh));
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .hero-circle-mobile {
+        width: min(70vw, 46svh);
+        height: min(70vw, 46svh);
+        margin-bottom: calc(-0.08 * min(70vw, 46svh));
+      }
+    }
+    @keyframes fadeSlideUp {
+      0% { opacity: 0; transform: translateY(18px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cleanerRise {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes arcScaleIn {
+      0% { opacity: 0; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes badgeFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .anim-fade-up {
+      opacity: 0;
+      animation: fadeSlideUp 0.65s ease-out forwards;
+    }
+    .anim-delay-1 { animation-delay: 0.08s; }
+    .anim-delay-2 { animation-delay: 0.18s; }
+    .anim-delay-3 { animation-delay: 0.28s; }
+    .anim-cleaner {
+      opacity: 0;
+      animation: cleanerRise 0.75s ease-out 0.12s forwards;
+    }
+    .anim-arc {
+      opacity: 0;
+      animation: arcScaleIn 0.85s ease-out 0.04s forwards;
+    }
+    .anim-badge {
+      opacity: 0;
+      animation: fadeSlideUp 0.65s ease-out 0.3s forwards, badgeFloat 3.6s ease-in-out 1s infinite;
+    }
+    .hero-ring-spin {
+      animation: spinSlow 45s linear infinite;
+    }
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .ba-slider-container {
+      user-select: none;
+      touch-action: pan-y;
+    }
+  </style>
+<style>#main-navbar.fixed { height: 68px !important; } #main-navbar.fixed img { width: 52px !important; height: 52px !important; } @media (min-width: 1024px) { #main-navbar.fixed { height: 80px !important; } #main-navbar.fixed img { width: 64px !important; height: 64px !important; } } .hero-person-mask { -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 100%); mask-composite: intersect; } .hero-person-desktop { height: 86%; aspect-ratio: 4 / 5; } .hero-disc-desktop { height: 115%; aspect-ratio: 1 / 1; } .hero-person-mobile { width: min(94vw, 50svh); height: min(94vw, 50svh); } .hero-disc-mobile { width: calc(1.45 * min(94vw, 50svh)); height: calc(1.45 * min(94vw, 50svh)); } @media (min-width: 768px) and (max-width: 1023px) { .hero-person-mobile { width: min(78vw, 50svh); height: min(78vw, 50svh); } .hero-disc-mobile { width: calc(1.45 * min(78vw, 50svh)); height: calc(1.45 * min(78vw, 50svh)); } }</style><style>@media print{.gr_no_print, :host(.gr_no_print), [data-grammarly-part]{display:none !important}}.f1l1o3bf{font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif, Arial;font-style:normal;font-weight:400}.f1l1o3bf button, .f1l1o3bf input, .f1l1o3bf textarea{font-family:inherit}.f1i95ii3{border-top:0.5px solid var(--origin-color-border-base-subdued)}.f1a8rywe{min-width:0}.f1mpvv25{min-width:100%;width:0}.fjz5tje{-moz-appearance:none;-webkit-appearance:none;appearance:none;background:none;border:none;color:var(--origin-color-text-base-default);cursor:pointer;font:inherit;letter-spacing:inherit;padding:0;text-decoration:underline;text-underline-position:from-font}.f1h70aqx{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden;width:200px}.f1lwxb0v{aspect-ratio:176 / 132;background:var(--origin-color-background-base-subdued) url("chrome-extension://kbfnbcaeplbcioakkpcpgfkobkghlhen/src/images/573410b5b74f0e2b/inline-go-onboarding-welcoming-card.svg") center / contain no-repeat;border-radius:var(--origin-radius-3);width:100%}@keyframes f1xlrmat{0%,100%{fill:var(--origin-purple-40)}20%{fill:var(--origin-blue-40)}40%{fill:var(--origin-teal-40)}60%{fill:var(--origin-green-40)}80%{fill:var(--origin-orange-40)}}.f10wkw6u{display:inline-flex}.f1hl6kb5 svg[data-icon] path{animation:f1xlrmat 3s linear infinite}@media (prefers-reduced-motion: reduce){.f1hl6kb5 svg[data-icon] path{animation:none;fill:var(--origin-purple-40)}}.fmq2x1j{align-items:center;align-self:stretch;background-color:var(--origin-color-background-base-default);box-sizing:border-box;justify-content:flex-start;padding:8px 8px 8px 16px;transition:min-width 150ms cubic-bezier(0.05, 0.6, 0, 1), max-width 150ms cubic-bezier(0.05, 0.6, 0, 1), height 150ms cubic-bezier(0.05, 0.6, 0, 1)}.fmq2x1j .origin-text-field{min-width:60px !important}.fmq2x1j .origin-text-field-container{outline:unset !important}.f1l341kl{flex-grow:1;min-width:0;overflow:hidden;transition:width 0.2s ease, opacity 0.15s ease}.f16j9z5c{flex-shrink:0}.fqfe0y8{align-items:center;display:flex;flex-shrink:0;justify-content:center}.f6s1ra9{color:var(--origin-color-text-base-subdued);font-size:12px;line-height:30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fsdve5q{border:unset !important;font-size:12px !important;height:30px !important;padding:0 !important}.f1y7tzm9{border-radius:50%;flex-shrink:0;height:30px;width:30px}.fkqitdh{font-size:12px;padding-right:16px;pointer-events:none;position:absolute;visibility:hidden;white-space:pre}.fa7ohrq{background:transparent;border:none;border-top-left-radius:20px;border-top-right-radius:20px;display:block;overflow:hidden;vertical-align:top}.f1lzxbh5{transform:none}.f2iyhnc{--ease-out:cubic-bezier(0, 0.8, 0.2, 1)}.f1c6kbrm{height:0;overflow:hidden;pointer-events:none;width:0}.fkiiwe1{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);box-sizing:content-box;display:flex;flex-direction:column;min-width:200px;overflow:hidden;transition:width 300ms cubic-bezier(0, 0.8, 0.2, 1), height 300ms cubic-bezier(0, 0.8, 0.2, 1)}.f1mgyl9u{position:relative}.fkxp4c0{background:transparent !important;border:none !important;border-radius:0 !important;border-top:0.5px solid var(--origin-color-border-base-subdued) !important;box-shadow:none !important;box-sizing:border-box;min-width:200px;width:-moz-max-content;width:max-content}.f1w5w47h{position:absolute;right:8px;top:50%;transform:translateY(-50%);z-index:1}.fhbth78{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden}.f15s28ju{box-sizing:border-box;max-height:calc(100vh - 200px);overflow-y:auto}.f15s28ju button[role="menuitem"]{flex-shrink:0}.fcym66q{min-width:100%;width:-moz-max-content;width:max-content}@keyframes fdtsqc5{to{opacity:0.6}}.fd2y4zu{display:inline-flex;position:absolute;right:4px;top:50%;transform:translateY(-50%);visibility:hidden}.fd2y4zu[data-pinned]{visibility:visible}.f5teku[data-pinned]{background-color:var(--origin-color-background-neutral-subdued)}.f5teku[aria-busy="true"]{animation:fdtsqc5 0s 300ms forwards}.fcj68y6{position:relative}.fcj68y6:hover .fd2y4zu, .fcj68y6:focus-within .fd2y4zu{visibility:visible}.fpgq9hd [role="menuitem"]:not([data-menu-pin]){padding-right:calc(var(--origin-size-control-small) + 4px + 8px)}.fpgq9hd:hover [role="menuitem"]:not([data-menu-pin]):not(:disabled), .fpgq9hd:focus-within [role="menuitem"]:not([data-menu-pin]){background:var(--origin-color-fill-hover-default)}@keyframes f1gwuh0p{from{opacity:0}to{opacity:1}}.fvrf9c6{animation:f1gwuh0p 0.2s cubic-bezier(0.1, 0.65, 0.2, 1) forwards;max-width:-moz-fit-content;max-width:fit-content;opacity:0}.f1xouhq2{background:transparent !important;cursor:default !important;max-width:100%;padding:0 !important;width:100%}.f1xouhq2 > span{display:flex;flex:1 1 auto}.f1xouhq2 > span > .gds-box{display:flex;flex:1 1 auto;padding-bottom:0 !important;padding-top:0 !important}.f1xouhq2 > span > .gds-box > .gds-flex{flex:1 1 auto}.f1xouhq2 button path{--origin-color-menu-icon-hover:currentColor !important}.f1xouhq2:focus .f1446dei{background:var(--origin-color-button-tertiary-fill-hover)}</style><style>@media print{.gr_no_print, :host(.gr_no_print), [data-grammarly-part]{display:none !important}}.f1l1o3bf{font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif, Arial;font-style:normal;font-weight:400}.f1l1o3bf button, .f1l1o3bf input, .f1l1o3bf textarea{font-family:inherit}.f1i95ii3{border-top:0.5px solid var(--origin-color-border-base-subdued)}.f1a8rywe{min-width:0}.f1mpvv25{min-width:100%;width:0}.fjz5tje{-moz-appearance:none;-webkit-appearance:none;appearance:none;background:none;border:none;color:var(--origin-color-text-base-default);cursor:pointer;font:inherit;letter-spacing:inherit;padding:0;text-decoration:underline;text-underline-position:from-font}.f1h70aqx{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden;width:200px}.f1lwxb0v{aspect-ratio:176 / 132;background:var(--origin-color-background-base-subdued) url("chrome-extension://kbfnbcaeplbcioakkpcpgfkobkghlhen/src/images/573410b5b74f0e2b/inline-go-onboarding-welcoming-card.svg") center / contain no-repeat;border-radius:var(--origin-radius-3);width:100%}@keyframes f1xlrmat{0%,100%{fill:var(--origin-purple-40)}20%{fill:var(--origin-blue-40)}40%{fill:var(--origin-teal-40)}60%{fill:var(--origin-green-40)}80%{fill:var(--origin-orange-40)}}.f10wkw6u{display:inline-flex}.f1hl6kb5 svg[data-icon] path{animation:f1xlrmat 3s linear infinite}@media (prefers-reduced-motion: reduce){.f1hl6kb5 svg[data-icon] path{animation:none;fill:var(--origin-purple-40)}}.fmq2x1j{align-items:center;align-self:stretch;background-color:var(--origin-color-background-base-default);box-sizing:border-box;justify-content:flex-start;padding:8px 8px 8px 16px;transition:min-width 150ms cubic-bezier(0.05, 0.6, 0, 1), max-width 150ms cubic-bezier(0.05, 0.6, 0, 1), height 150ms cubic-bezier(0.05, 0.6, 0, 1)}.fmq2x1j .origin-text-field{min-width:60px !important}.fmq2x1j .origin-text-field-container{outline:unset !important}.f1l341kl{flex-grow:1;min-width:0;overflow:hidden;transition:width 0.2s ease, opacity 0.15s ease}.f16j9z5c{flex-shrink:0}.fqfe0y8{align-items:center;display:flex;flex-shrink:0;justify-content:center}.f6s1ra9{color:var(--origin-color-text-base-subdued);font-size:12px;line-height:30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fsdve5q{border:unset !important;font-size:12px !important;height:30px !important;padding:0 !important}.f1y7tzm9{border-radius:50%;flex-shrink:0;height:30px;width:30px}.fkqitdh{font-size:12px;padding-right:16px;pointer-events:none;position:absolute;visibility:hidden;white-space:pre}.fa7ohrq{background:transparent;border:none;border-top-left-radius:20px;border-top-right-radius:20px;display:block;overflow:hidden;vertical-align:top}.f1lzxbh5{transform:none}.f2iyhnc{--ease-out:cubic-bezier(0, 0.8, 0.2, 1)}.f1c6kbrm{height:0;overflow:hidden;pointer-events:none;width:0}.fkiiwe1{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);box-sizing:content-box;display:flex;flex-direction:column;min-width:200px;overflow:hidden;transition:width 300ms cubic-bezier(0, 0.8, 0.2, 1), height 300ms cubic-bezier(0, 0.8, 0.2, 1)}.f1mgyl9u{position:relative}.fkxp4c0{background:transparent !important;border:none !important;border-radius:0 !important;border-top:0.5px solid var(--origin-color-border-base-subdued) !important;box-shadow:none !important;box-sizing:border-box;min-width:200px;width:-moz-max-content;width:max-content}.f1w5w47h{position:absolute;right:8px;top:50%;transform:translateY(-50%);z-index:1}.fhbth78{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden}.f15s28ju{box-sizing:border-box;max-height:calc(100vh - 200px);overflow-y:auto}.f15s28ju button[role="menuitem"]{flex-shrink:0}.fcym66q{min-width:100%;width:-moz-max-content;width:max-content}@keyframes fdtsqc5{to{opacity:0.6}}.fd2y4zu{display:inline-flex;position:absolute;right:4px;top:50%;transform:translateY(-50%);visibility:hidden}.fd2y4zu[data-pinned]{visibility:visible}.f5teku[data-pinned]{background-color:var(--origin-color-background-neutral-subdued)}.f5teku[aria-busy="true"]{animation:fdtsqc5 0s 300ms forwards}.fcj68y6{position:relative}.fcj68y6:hover .fd2y4zu, .fcj68y6:focus-within .fd2y4zu{visibility:visible}.fpgq9hd [role="menuitem"]:not([data-menu-pin]){padding-right:calc(var(--origin-size-control-small) + 4px + 8px)}.fpgq9hd:hover [role="menuitem"]:not([data-menu-pin]):not(:disabled), .fpgq9hd:focus-within [role="menuitem"]:not([data-menu-pin]){background:var(--origin-color-fill-hover-default)}@keyframes f1gwuh0p{from{opacity:0}to{opacity:1}}.fvrf9c6{animation:f1gwuh0p 0.2s cubic-bezier(0.1, 0.65, 0.2, 1) forwards;max-width:-moz-fit-content;max-width:fit-content;opacity:0}.f1xouhq2{background:transparent !important;cursor:default !important;max-width:100%;padding:0 !important;width:100%}.f1xouhq2 > span{display:flex;flex:1 1 auto}.f1xouhq2 > span > .gds-box{display:flex;flex:1 1 auto;padding-bottom:0 !important;padding-top:0 !important}.f1xouhq2 > span > .gds-box > .gds-flex{flex:1 1 auto}.f1xouhq2 button path{--origin-color-menu-icon-hover:currentColor !important}.f1xouhq2:focus .f1446dei{background:var(--origin-color-button-tertiary-fill-hover)}</style><style id="hero-rebuild-styles">.hero-heading-desktop{font-size:clamp(38px,4vw,60px);line-height:1.08;font-weight:800}.hero-heading-mobile{font-size:clamp(30px,8.4vw,40px);line-height:1.1;font-weight:800}@media (min-width:768px) and (max-width:1023px){.hero-heading-mobile{font-size:clamp(36px,5.6vw,52px)}}@media (max-width:479px){.hero-checks-mobile{display:none}}.hero-seamless-mask{-webkit-mask-image:linear-gradient(to right,transparent 0%,black 7%,black 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 7%,black 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,black 7%,black 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 7%,black 100%);mask-composite:intersect}.hero-desktop-square{height:100%;max-height:56vw;aspect-ratio:1/1}</style></head>
+<body class="bg-[#FFFFFF] text-[#4B5565] text-[16px] antialiased selection:bg-[#FDB927] selection:text-[#1B2A41]" data-new-gr-c-s-check-loaded="14.1355.0" data-gr-ext-installed="" data-gr-aaa-loaded="14.1355.0">
+<!-- TOP BAR + NAVBAR + HERO (100svh, flat #1B2A41, overflow hidden) -->
+<div class="hero-viewport flex flex-col relative bg-[#1C2E46]" id="home">
+<!-- 1. TOP BAR -->
+<div class="bg-[#111C2E] text-[#FFFFFF] py-1.5 px-4 md:px-12 shrink-0 z-30">
+<div class="max-w-[1440px] mx-auto flex items-center justify-center md:justify-between text-[13px]">
+<div class="hidden md:flex items-center gap-6">
+<a class="flex items-center gap-1.5 hover:text-[#FDB927] transition-colors" href="mailto:milea36@gmail.com">
+<span class="material-symbols-outlined text-[#FDB927]" style="font-size: 15px;">mail</span>
+<span>milea36@gmail.com</span>
+</a>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[#FDB927]" style="font-size: 15px;">location_on</span>
+<span>Terra Vista, Dunlap, IL 61614</span>
+</span>
+</div>
+<a class="flex items-center gap-1.5 font-semibold hover:text-[#FDB927] transition-colors" href="tel:+13096699437">
+<span class="material-symbols-outlined text-[#FDB927]" style="font-size: 15px;">call</span>
+<span>+1 309-669-9437</span>
+</a>
+</div>
+</div>
+<!-- 2. NAVBAR INSIDE HERO -->
+<header class="relative z-40 w-full h-[76px] md:h-[88px] lg:h-[104px] shrink-0 transition-all duration-300 bg-[#1C2E46]" id="main-navbar">
+<nav class="max-w-[1440px] h-full mx-auto px-4 md:px-12 flex items-center justify-between gap-4">
+<a class="flex items-center shrink-0" href="#home">
+<img alt="Sunshine Cleaning Co. Logo" class="w-[60px] h-[60px] md:w-[72px] md:h-[72px] lg:w-[84px] lg:h-[84px] rounded-full object-cover border-2 border-[#FFFFFF] transition-all duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag">
+</a>
+<!-- Desktop Nav Links -->
+<div class="hidden lg:flex items-center gap-7 text-[15px] font-medium">
+<a class="nav-link relative text-[#FFFFFF] pb-1 transition-colors" href="#home">
+            Home
+            <span class="absolute left-0 right-0 -bottom-0.5 h-0.5 bg-[#FDB927] rounded-full"></span>
+</a>
+<a class="nav-link text-[#FFFFFF] hover:text-[#FDB927] transition-colors" href="#about">About</a>
+<a class="nav-link text-[#FFFFFF] hover:text-[#FDB927] transition-colors" href="#services">Services</a>
+<a class="nav-link text-[#FFFFFF] hover:text-[#FDB927] transition-colors" href="#gallery">Gallery</a>
+<a class="nav-link text-[#FFFFFF] hover:text-[#FDB927] transition-colors" href="#process">Process</a>
+<a class="nav-link text-[#FFFFFF] hover:text-[#FDB927] transition-colors" href="#contact">Contact</a>
+</div>
+<!-- Desktop Right Actions -->
+<div class="hidden lg:flex items-center gap-5">
+<a class="hidden xl:flex items-center gap-1.5 text-[15px] font-semibold text-[#FFFFFF] hover:text-[#FDB927] transition-colors" href="tel:+13096699437">
+<span class="material-symbols-outlined text-[#FDB927]" style="font-size: 18px;">call</span>
+<span>+1 309-669-9437</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold px-5 py-2.5 rounded-full hover:brightness-105 transition-all duration-200" href="#contact">
+<span>Get a Free Estimate</span>
+<span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+<!-- Mobile / Tablet Hamburger -->
+<button aria-label="Open navigation menu" class="lg:hidden p-2 rounded-lg text-[#FFFFFF] hover:bg-white/10 transition-colors" id="mobile-menu-open">
+<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</nav>
+</header>
+<!-- 3. HERO CONTENT -->
+<div class="relative flex-1 min-h-0 w-full overflow-hidden"><svg aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.05]" fill="none" preserveAspectRatio="none" viewBox="0 0 1200 700"><circle cx="150" cy="120" r="320" stroke="#ffffff" stroke-width="1.5"></circle><circle cx="150" cy="120" r="460" stroke="#ffffff" stroke-width="1"></circle><path d="M-80 580 Q 320 340 720 620" stroke="#ffffff" stroke-width="1.5"></path></svg><div class="hidden lg:flex max-w-[1440px] h-full mx-auto px-12 items-center justify-between relative z-10"><div class="flex flex-col items-start text-left max-w-[700px] gap-5 z-20"><p class="anim-fade-up text-[12px] uppercase tracking-[0.14em] text-[#EAF2FB] font-bold">WELCOME TO SUNSHINE CLEANING CO.</p><h1 class="anim-fade-up anim-delay-1 hero-heading-desktop text-[#FFFFFF]"><span class="block whitespace-nowrap">A Cleaner Space,</span><span class="block whitespace-nowrap text-[#FDB927]">A Brighter Day</span></h1><p class="anim-fade-up anim-delay-2 text-[16px] leading-[1.6] text-[#FFFFFF]/80 max-w-[520px]">Sunshine Cleaning Co. takes care of deep cleans, move in and move out cleans and everyday cleaning for homes and businesses in Dunlap, Illinois. Call or request your free estimate today, because spots fill fast.</p><div class="anim-fade-up anim-delay-2 flex flex-wrap items-center gap-6 text-[#FFFFFF] text-[16px] font-medium"><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Professional</span></span><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Friendly</span></span><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Convenient</span></span></div><div class="anim-fade-up anim-delay-3 flex items-center gap-4 pt-1"><a class="inline-flex items-center gap-2 bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold px-6 py-3.5 rounded-full hover:brightness-105 hover:-translate-y-0.5 transition-all duration-200" href="#contact"><span>GET A FREE ESTIMATE</span><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 18px;">arrow_forward</span></a><a class="inline-flex items-center gap-2 border-2 border-[#FFFFFF] text-[#FFFFFF] text-[15px] font-bold px-6 py-3.5 rounded-full hover:bg-[#FDB927] hover:text-[#1B2A41] hover:border-[#FDB927] hover:-translate-y-0.5 transition-all duration-200" href="tel:+13096699437"><span>CALL NOW</span><span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span></a></div></div><div class="hero-desktop-square self-end relative flex items-end justify-end shrink-0 z-10"><picture class="anim-cleaner block w-full h-full"><source media="(min-width:1024px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuDXeXDIA10PRHvlZQNC8M86ZG2pY-8YvsXig4ReQ-llDKnzr3XYQYVGQpgW4pnqYzCqU5mipbH4rXGcDf0kb_NXlpH_HWl0xN9NIMQnRHw6d3Manc_LZUmbzJwpHc3pp-SM-7U77cvZg_WBk1Fa4X2MD8r8QsvXrq2FJAhKrsAK4f99RYVjINaftbImYjRP70lBIXZZCWSJ_gGZL3j8W5yiBJ6S9af81T4lEVw45ZUN"><source media="(min-width:768px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuCciFnESSgyXKDmrgK4PMFJCc0UL6RlvD8b2GwV70_eTSB_MeVsAi4LyoTQgmElna_CUT2SCrXZkar2bMChmf10ED3ObiNILDCnOY5AKxPe0YrrOdlRf6hXod1549ILvAXrRrqCtTVXGgSk6ZMD6MGKXx2okaShFzNFyeP-LUMpBD7Y1Y_2rBWTjRSNIW0QEg0rBoWI_Ibk-kAyjNWrDwpxzmE2CsizYYKgsHsOsUQc"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd7UWXZZUjkxXTqEcH4MNOBNUAFOvSDWlTj5pb5EdTzbj1otqZqTdG8ZDjvV5n025LFfSf2RpPKEKagm_CWgXgVGPj4n3409H2jyLNZUqjxHWTLAqJwDmivJr4ABLPPcDlLCXWV3T2eumzrlzXPE7MoKMU5WHssDDlIGyhkYxwJxwKgnrzm7_Vn_qfEE-Im9k1ALiBoDjE8FCB4Oqg-LM5J03nF-9LamDcS3h1ttL7" alt="Smiling Sunshine Cleaning Co. cleaner" width="896" height="1200" class="hero-seamless-mask w-full h-full" style="display: block; object-fit: contain; object-position: bottom center; color: transparent; font-size: 0;"></picture><div class="anim-badge absolute left-[22%] bottom-[18%] bg-[#FFFFFF] rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-3 z-30"><div class="w-9 h-9 rounded-full bg-[#EAF2FB] text-[#E8691E] flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 18px;">request_quote</span></div><div class="leading-tight text-left"><span class="block text-[15px] font-bold text-[#1B2A41]">Free Estimates</span><span class="block text-[12px] text-[#4B5565]">Call today</span></div></div></div></div><div class="lg:hidden flex flex-col h-full w-full px-4 sm:px-8 relative z-10"><div class="shrink-0 pt-6 pb-0 flex flex-col items-start text-left gap-4"><p class="anim-fade-up text-[11px] sm:text-[12px] uppercase tracking-[0.12em] text-[#EAF2FB] font-bold">WELCOME TO SUNSHINE CLEANING CO.</p><h1 class="anim-fade-up anim-delay-1 hero-heading-mobile text-[#FFFFFF]"><span class="block md:whitespace-nowrap">A Cleaner Space,</span><span class="block md:whitespace-nowrap text-[#FDB927]">A Brighter Day</span></h1><p class="anim-fade-up anim-delay-2 text-[14px] sm:text-[15px] leading-[1.5] text-[#FFFFFF]/80 w-full">Sunshine Cleaning Co. takes care of deep cleans, move in and move out cleans and everyday cleaning for homes and businesses in Dunlap, Illinois. Call or request your free estimate today, because spots fill fast.</p><div class="hero-checks-mobile anim-fade-up anim-delay-2 flex flex-wrap items-center gap-4 sm:gap-5 text-[#FFFFFF] text-[13px] sm:text-[15px] font-medium"><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Professional</span></span><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Friendly</span></span><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Convenient</span></span></div><div class="anim-fade-up anim-delay-3 grid grid-cols-2 gap-2.5 w-full md:max-w-[420px]"><a class="inline-flex items-center justify-center gap-1.5 bg-[#FDB927] text-[#1B2A41] text-[12px] sm:text-[14px] font-bold px-3 py-2.5 sm:py-3 rounded-full" href="#contact"><span>GET A FREE ESTIMATE</span><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 16px;">arrow_forward</span></a><a class="inline-flex items-center justify-center gap-1.5 border-2 border-[#FFFFFF] text-[#FFFFFF] text-[12px] sm:text-[14px] font-bold px-3 py-2.5 sm:py-3 rounded-full" href="tel:+13096699437"><span>CALL NOW</span><span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span></a></div></div><div class="flex-1 min-h-0 mt-6 md:mt-8 flex items-end justify-center relative"><div class="relative h-full max-w-[100vw] flex items-end justify-center"><picture class="anim-cleaner block h-full w-auto max-w-[100vw]"><source media="(min-width:1024px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuDXeXDIA10PRHvlZQNC8M86ZG2pY-8YvsXig4ReQ-llDKnzr3XYQYVGQpgW4pnqYzCqU5mipbH4rXGcDf0kb_NXlpH_HWl0xN9NIMQnRHw6d3Manc_LZUmbzJwpHc3pp-SM-7U77cvZg_WBk1Fa4X2MD8r8QsvXrq2FJAhKrsAK4f99RYVjINaftbImYjRP70lBIXZZCWSJ_gGZL3j8W5yiBJ6S9af81T4lEVw45ZUN"><source media="(min-width:768px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuCciFnESSgyXKDmrgK4PMFJCc0UL6RlvD8b2GwV70_eTSB_MeVsAi4LyoTQgmElna_CUT2SCrXZkar2bMChmf10ED3ObiNILDCnOY5AKxPe0YrrOdlRf6hXod1549ILvAXrRrqCtTVXGgSk6ZMD6MGKXx2okaShFzNFyeP-LUMpBD7Y1Y_2rBWTjRSNIW0QEg0rBoWI_Ibk-kAyjNWrDwpxzmE2CsizYYKgsHsOsUQc"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd7UWXZZUjkxXTqEcH4MNOBNUAFOvSDWlTj5pb5EdTzbj1otqZqTdG8ZDjvV5n025LFfSf2RpPKEKagm_CWgXgVGPj4n3409H2jyLNZUqjxHWTLAqJwDmivJr4ABLPPcDlLCXWV3T2eumzrlzXPE7MoKMU5WHssDDlIGyhkYxwJxwKgnrzm7_Vn_qfEE-Im9k1ALiBoDjE8FCB4Oqg-LM5J03nF-9LamDcS3h1ttL7" alt="Smiling Sunshine Cleaning Co. cleaner" width="896" height="1200" class="hero-seamless-mask h-full w-auto max-w-[100vw]" style="display: block; object-fit: contain; object-position: bottom center; color: transparent; font-size: 0;"></picture><div class="anim-badge absolute left-[10%] sm:left-[18%] bottom-[16%] bg-[#FFFFFF] rounded-xl px-2.5 py-1.5 sm:px-3.5 sm:py-2 shadow-xl flex items-center gap-2 z-30"><div class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#EAF2FB] text-[#E8691E] flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 16px;">request_quote</span></div><div class="leading-tight text-left"><span class="block text-[12px] sm:text-[14px] font-bold text-[#1B2A41]">Free Estimates</span><span class="block text-[10px] sm:text-[11px] text-[#4B5565]">Call today</span></div></div></div></div></div></div>
+</div>
+<!-- Mobile/Tablet Slide-In Sidebar -->
+<div class="fixed inset-0 bg-[#111C2E]/70 z-50 hidden transition-opacity duration-300" id="mobile-sidebar-overlay"></div>
+<aside class="fixed top-0 right-0 h-full w-80 max-w-full bg-[#FFFFFF] z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 shadow-2xl" id="mobile-sidebar">
+<div>
+<div class="flex items-center justify-between pb-6 border-b border-[#EAF2FB]">
+<img alt="Sunshine Cleaning Co." class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag">
+<button aria-label="Close navigation menu" class="p-2 rounded-full bg-[#F6F9FC] text-[#1B2A41] hover:bg-[#FDB927] transition-colors" id="mobile-menu-close">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-4 mt-6 text-[18px] font-semibold">
+<a class="mobile-nav-link text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="#home">Home</a>
+<a class="mobile-nav-link text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="#about">About</a>
+<a class="mobile-nav-link text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="#services">Services</a>
+<a class="mobile-nav-link text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="#gallery">Gallery</a>
+<a class="mobile-nav-link text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="#process">Process</a>
+<a class="mobile-nav-link text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="#contact">Contact</a>
+</nav>
+</div>
+<div class="space-y-3 pt-6 border-t border-[#EAF2FB]">
+<a class="flex items-center justify-center gap-2 w-full py-3 rounded-full border-2 border-[#1B2A41] text-[#1B2A41] text-[15px] font-bold" href="tel:+13096699437">
+<span class="material-symbols-outlined" style="font-size: 18px;">call</span>
+<span>+1 309-669-9437</span>
+</a>
+<a class="mobile-nav-link flex items-center justify-center gap-2 w-full py-3 rounded-full bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold" href="#contact">
+<span>Get a Free Estimate</span>
+<span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</aside>
+<!-- 1. ABOUT US (Clenzo About Layout) - #FFFFFF -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#FFFFFF] reveal-on-scroll is-visible" id="about">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Left: Photo Collage -->
+<div class="lg:col-span-6 relative pb-10 sm:pb-12 pr-4 sm:pr-10">
+<div class="relative w-full max-w-[500px] mx-auto lg:mx-0">
+<!-- Large Tall Rounded Photo -->
+<div class="rounded-[28px] overflow-hidden shadow-xl aspect-[3/4] max-h-[520px] w-full">
+<img alt="Friendly smiling cleaner wiping a sunlit window" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyZEUJDFaisfTjblSjGRRoMEp2S4btzI-yrBplqVnOhWc3gpb00hAE-IJuczBBCMtTzC8ZlaEzQclaY-HS-TzUiKIUAChmJda1htAiV-z7asv3eRZmH4uQ4RGpByYm9yd_rAYEcF0f0P1tGm6HHT-jPnxleAkNiiFpVdYSFZoKTMUS795--CavXkUixpJdCpnUixZMNwkPqR7uVgBWOySEDMMqldxXMe7htO__F9PZ">
+</div>
+<!-- Navy Rounded Badge Top-Right -->
+<div class="absolute -top-4 -right-2 sm:-right-6 bg-[#1B2A41] text-[#FFFFFF] rounded-2xl px-5 py-4 shadow-xl z-20 text-left">
+<span class="block text-[26px] sm:text-[30px] font-extrabold text-[#FDB927] leading-none">Local</span>
+<span class="block text-[12px] sm:text-[13px] text-[#FFFFFF] font-medium mt-1">Dunlap, Illinois team</span>
+</div>
+<!-- Smaller Rounded Photo Overlapping Bottom-Right -->
+<div class="absolute -bottom-8 -right-2 sm:-right-8 w-44 h-44 sm:w-56 sm:h-56 rounded-[24px] overflow-hidden border-[6px] border-[#FFFFFF] shadow-2xl z-20">
+<img alt="Gloved hands wiping a clean white kitchen counter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-usVezpK23xhGUHu2QSxdRzCP-3lo0E7tOckWSGSuMwAQwz4HVcEZlAq9RMBRzTSfpqZOnmkIEt_OpIdmdFf1KtD_1h-Z0H4uAJ_2Heg9_cZpqmuhkKRoLJvqjuppPzaCy8PwnAbqIyaC-ObwX-t539Ihoe-upy2cOZHhnti1OR5wRrkmYO4SD3SIAA5m423gDsrv0-_fR6PwvrYHMsk5Yf-wYMMaBw_VxhOKoA5g">
+</div>
+</div>
+</div>
+<!-- Right: About Text -->
+<div class="lg:col-span-6 space-y-6">
+<div class="inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.14em] text-[#1B2A41]">
+<span class="w-2.5 h-2.5 rounded-full bg-[#E8691E]"></span>
+<span>ABOUT SUNSHINE CLEANING CO.</span>
+</div>
+<h2 class="section-heading text-[#1B2A41]">
+        Spotless Homes And Workspaces, <span class="text-[#E8691E]">Done Right</span>
+</h2>
+<p class="text-[16px] text-[#4B5565] leading-relaxed">
+        Sunshine Cleaning Co. is a local cleaning service in Dunlap, Illinois. We take care of deep cleans, move in and move out cleans, basic cleans and extra duties for homes and businesses. Call for a free estimate today.
+      </p>
+<!-- Two Feature Items Side by Side -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#EAF2FB] text-[#1B2A41] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 26px;">home_work</span>
+</div>
+<div>
+<h3 class="text-[17px] font-bold text-[#1B2A41] mb-1">Residential and Commercial</h3>
+<p class="text-[14px] text-[#4B5565]">One reliable team for homes and business spaces.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#EAF2FB] text-[#1B2A41] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 26px;">request_quote</span>
+</div>
+<div>
+<h3 class="text-[17px] font-bold text-[#1B2A41] mb-1">Free Estimates</h3>
+<p class="text-[14px] text-[#4B5565]">Call or send a request and get an estimate.</p>
+</div>
+</div>
+</div>
+<!-- Thin Divider -->
+<div class="border-t border-[#EAF2FB] pt-6 flex flex-wrap items-center gap-6">
+<a class="inline-flex items-center gap-2 bg-[#1B2A41] text-[#FFFFFF] text-[15px] font-bold px-6 py-3.5 rounded-full hover:bg-[#111C2E] transition-colors" href="#booking">
+<span>Get a Free Estimate</span>
+<span class="material-symbols-outlined text-[#FFFFFF]" style="font-size: 18px;">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 text-[15px] font-bold text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="tel:+13096699437">
+<span class="material-symbols-outlined text-[#E8691E]" style="font-size: 20px;">call</span>
+<span>Call +1 309-669-9437</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. SERVICES (Qleen "Popular Services" Bento Grid) - #F6F9FC -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#F6F9FC] reveal-on-scroll is-visible" id="services">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center max-w-3xl mx-auto mb-12">
+<div class="inline-flex items-center gap-1.5 text-[#E8691E] text-[12px] font-bold uppercase tracking-[0.14em] mb-2">
+<span class="material-symbols-outlined" style="font-size: 18px;">auto_awesome</span>
+<span>OUR SERVICES</span>
+</div>
+<h2 class="section-heading text-[#1B2A41] mb-5">
+        Popular <span class="text-[#E8691E]">Cleaning Services</span>
+</h2>
+<div class="flex flex-wrap items-center justify-center gap-6 text-[15px] font-semibold text-[#1B2A41]">
+<span class="inline-flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-[#E8691E] text-[#FFFFFF] inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span>
+</span>
+<span>Free Estimates</span>
+</span>
+<span class="inline-flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-[#E8691E] text-[#FFFFFF] inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span>
+</span>
+<span>Residential and Commercial</span>
+</span>
+<span class="inline-flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-[#E8691E] text-[#FFFFFF] inline-flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span>
+</span>
+<span>Local Dunlap Team</span>
+</span>
+</div>
+</div>
+<!-- Bento Grid: 3 columns x 2 rows on desktop, 2 columns x 3 rows on tablet/mobile -->
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- 1. Top-left: Tall Image Card (Deep Cleans) -->
+<div class="group relative rounded-[32px] overflow-hidden min-h-[340px] lg:min-h-[380px] shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end p-6 sm:p-8">
+<img alt="Deep Cleans" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrD8aCjb2Y17dIhsrwdVd8TehVEuCgnil6NsZna6GEmcyzdFsaXQv66AyBHTusXQD0xRSNL40pHhwkUjAzDgFyBisV7CiEAFAqvvSSN5ZyZTB7xP0QsJU6lSlzpdZdVL47uxejmuYYRpSsyTzuqbnRbR_XI7pV4BCwgOoKtA2gv04w5IU7CqseDry6Ef2hzGPk3LdGF1CrSJod0XKMpRcZk1lE8hEi6kzTDLzdQ9AyPXUw">
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B2A41] via-[#1B2A41]/60 to-transparent"></div>
+<div class="relative z-10 text-[#FFFFFF]">
+<h3 class="text-[20px] sm:text-[24px] font-bold mb-2">Deep Cleans</h3>
+<p class="text-[13px] sm:text-[15px] text-[#EAF2FB] mb-5">Thorough top to bottom cleaning for kitchens, bathrooms and every room.</p>
+<a class="inline-flex items-center gap-2 bg-[#E8691E] text-[#FFFFFF] text-[13px] sm:text-[14px] font-bold px-5 py-2.5 rounded-full hover:brightness-110 transition-all" href="#booking">
+<span>View More</span>
+</a>
+</div>
+</div>
+<!-- 2. Top-center: Shorter Icon Card (Basic Cleans) -->
+<div class="group bg-[#EAF2FB] rounded-[32px] p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between min-h-[280px] lg:min-h-[320px]">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-[#FFFFFF] text-[#1B2A41] flex items-center justify-center mb-6 shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 26px;">cleaning_services</span>
+</div>
+<h3 class="text-[20px] sm:text-[24px] font-bold text-[#1B2A41] mb-2">Basic Cleans</h3>
+<p class="text-[14px] sm:text-[15px] text-[#4B5565]">Regular upkeep cleaning to keep your space fresh and tidy.</p>
+</div>
+<div class="flex justify-end mt-6">
+<a aria-label="View Basic Cleans" class="w-11 h-11 rounded-full bg-[#E8691E] text-[#FFFFFF] flex items-center justify-center group-hover:rotate-12 transition-transform duration-300" href="#booking">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 3. Top-right: Tall Image Card (Residential Cleaning) -->
+<div class="group relative rounded-[32px] overflow-hidden min-h-[340px] lg:min-h-[380px] shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end p-6 sm:p-8">
+<img alt="Residential Cleaning" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBzFW0dRJUe6Svmnht_9xO-FTjOvLdYCdLohbOCixuUu8SLKwXkMfuSqRpGLZDky4ZXImWNmqfUP7GcK2LNx7id2SIzFrXI4mMNZoYzvVC0cImROVSzxlgXUkJ68S9m_-9AWBRjQQJeqp84hIGTF4Fdg7RgWhJQnAMnyojQuvquKnop6mtZTR-jXAh-RjzKzzVQUz9W4J9-UkjzUYCUAMOOhJ-mizUVNSxoV4NAq6ZZ">
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B2A41] via-[#1B2A41]/60 to-transparent"></div>
+<div class="relative z-10 text-[#FFFFFF]">
+<h3 class="text-[20px] sm:text-[24px] font-bold mb-2">Residential Cleaning</h3>
+<p class="text-[13px] sm:text-[15px] text-[#EAF2FB] mb-5">Reliable cleaning for houses and apartments.</p>
+<a class="inline-flex items-center gap-2 bg-[#E8691E] text-[#FFFFFF] text-[13px] sm:text-[14px] font-bold px-5 py-2.5 rounded-full hover:brightness-110 transition-all" href="#booking">
+<span>View More</span>
+</a>
+</div>
+</div>
+<!-- 4. Bottom-left: Shorter Icon Card (Move In and Move Out Cleans) -->
+<div class="group bg-[#EAF2FB] rounded-[32px] p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between min-h-[280px] lg:min-h-[320px]">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-[#FFFFFF] text-[#1B2A41] flex items-center justify-center mb-6 shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 26px;">moving</span>
+</div>
+<h3 class="text-[20px] sm:text-[24px] font-bold text-[#1B2A41] mb-2">Move In and Move Out Cleans</h3>
+<p class="text-[14px] sm:text-[15px] text-[#4B5565]">Get a space ready for the next chapter.</p>
+</div>
+<div class="flex justify-end mt-6">
+<a aria-label="View Move In and Move Out Cleans" class="w-11 h-11 rounded-full bg-[#E8691E] text-[#FFFFFF] flex items-center justify-center group-hover:rotate-12 transition-transform duration-300" href="#booking">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 5. Bottom-center: Tall Image Card (Extra Duties) -->
+<div class="group relative rounded-[32px] overflow-hidden min-h-[340px] lg:min-h-[380px] shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end p-6 sm:p-8">
+<img alt="Extra Duties" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBTLgN50NIcyv2NOaInSTobyC_SrbzcCMXlbWcB4uWp5d7RARRyg-J7J42fylFx0QFAZYTgSj5YzNX4Y31fweHfpvEZvwe7XSwfgzfJw6HggKtYh1sk76dYYjeHfZQ5kDEIhR6Ot0khATbM52CXEGtuyp-hEcs7LQRyk7tg4B6SN3TwxPvKsWGSVKlJYO0bmCacDj6qesqX-TbGLywnFWRhPnL8fU3D6SOsHKX-QuLn3Q">
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B2A41] via-[#1B2A41]/60 to-transparent"></div>
+<div class="relative z-10 text-[#FFFFFF]">
+<h3 class="text-[20px] sm:text-[24px] font-bold mb-2">Extra Duties</h3>
+<p class="text-[13px] sm:text-[15px] text-[#EAF2FB] mb-5">Add-on tasks such as ovens and stovetops, on request.</p>
+<a class="inline-flex items-center gap-2 bg-[#E8691E] text-[#FFFFFF] text-[13px] sm:text-[14px] font-bold px-5 py-2.5 rounded-full hover:brightness-110 transition-all" href="#booking">
+<span>View More</span>
+</a>
+</div>
+</div>
+<!-- 6. Bottom-right: Shorter Icon Card (Commercial Cleaning) -->
+<div class="group bg-[#EAF2FB] rounded-[32px] p-6 sm:p-8 shadow-sm hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between min-h-[280px] lg:min-h-[320px]">
+<div>
+<div class="w-12 h-12 rounded-2xl bg-[#FFFFFF] text-[#1B2A41] flex items-center justify-center mb-6 shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 26px;">business</span>
+</div>
+<h3 class="text-[20px] sm:text-[24px] font-bold text-[#1B2A41] mb-2">Commercial Cleaning</h3>
+<p class="text-[14px] sm:text-[15px] text-[#4B5565]">Clean, welcoming offices and business spaces.</p>
+</div>
+<div class="flex justify-end mt-6">
+<a aria-label="View Commercial Cleaning" class="w-11 h-11 rounded-full bg-[#E8691E] text-[#FFFFFF] flex items-center justify-center group-hover:rotate-12 transition-transform duration-300" href="#booking">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. WHY CHOOSE US (Neatify 4-Item Row) - #FFFFFF -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#FFFFFF] reveal-on-scroll is-visible">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<div class="inline-flex items-center gap-1.5 text-[#E8691E] text-[12px] font-bold uppercase tracking-[0.14em] mb-2">
+<span class="material-symbols-outlined" style="font-size: 18px;">auto_awesome</span>
+<span>WHY CHOOSE US</span>
+</div>
+<h2 class="section-heading text-[#1B2A41]">
+        Why Choose <span class="text-[#E8691E]">Sunshine Cleaning Co.</span>?
+      </h2>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-[#EAF2FB]">
+<div class="flex items-start gap-4 lg:px-6 first:lg:pl-0">
+<div class="w-12 h-12 rounded-xl bg-[#EAF2FB] text-[#1B2A41] flex items-center justify-center shrink-0 border border-[#FDB927]">
+<span class="material-symbols-outlined" style="font-size: 26px;">home_work</span>
+</div>
+<div>
+<h3 class="text-[17px] font-bold text-[#1B2A41] leading-snug">Residential and Commercial</h3>
+<p class="text-[14px] text-[#4B5565] mt-1">homes and offices</p>
+</div>
+</div>
+<div class="flex items-start gap-4 lg:px-6">
+<div class="w-12 h-12 rounded-xl bg-[#EAF2FB] text-[#1B2A41] flex items-center justify-center shrink-0 border border-[#FDB927]">
+<span class="material-symbols-outlined" style="font-size: 26px;">request_quote</span>
+</div>
+<div>
+<h3 class="text-[17px] font-bold text-[#1B2A41] leading-snug">Free Estimates</h3>
+<p class="text-[14px] text-[#4B5565] mt-1">call or send a request</p>
+</div>
+</div>
+<div class="flex items-start gap-4 lg:px-6">
+<div class="w-12 h-12 rounded-xl bg-[#EAF2FB] text-[#1B2A41] flex items-center justify-center shrink-0 border border-[#FDB927]">
+<span class="material-symbols-outlined" style="font-size: 26px;">moving</span>
+</div>
+<div>
+<h3 class="text-[17px] font-bold text-[#1B2A41] leading-snug">Move In and Move Out</h3>
+<p class="text-[14px] text-[#4B5565] mt-1">ready for the next chapter</p>
+</div>
+</div>
+<div class="flex items-start gap-4 lg:px-6 last:lg:pr-0">
+<div class="w-12 h-12 rounded-xl bg-[#EAF2FB] text-[#1B2A41] flex items-center justify-center shrink-0 border border-[#FDB927]">
+<span class="material-symbols-outlined" style="font-size: 26px;">verified_user</span>
+</div>
+<div>
+<h3 class="text-[17px] font-bold text-[#1B2A41] leading-snug">Local Dunlap Team</h3>
+<p class="text-[14px] text-[#4B5565] mt-1">reliable and friendly</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. BOOKING FORM - #1B2A41 -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#1B2A41] reveal-on-scroll is-visible" id="booking">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="section-heading text-[#FFFFFF]">
+        Get Your <span class="text-[#FDB927]">Free Estimate</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<!-- Left: Large Rounded Photo with White Floating Badge -->
+<div class="lg:col-span-5 relative">
+<div class="rounded-[28px] overflow-hidden shadow-2xl h-[360px] lg:h-[520px]">
+<img alt="Smiling cleaner holding a spray bottle and folded cloth" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDdiWFqb_Fs_bz9ty9GH3-0bg30ZVnM6XNl_Lhot_MNe-13h83gcu2gTt4bVhzJU22_SOiLRWlPDb2WE1_ArogBHhhu8OPxgiul9_4ZqRLvShJThA3BVtMljN5rbFrPM9ETPIB4NNGJzPQWxHcxcFozKyeg9Web8TBIzFyTjpSiL4KAjB0kcqqfdez_akkB7JF6q8V78Ew_pa2cRz72jZoSvOr4BL1Jl54U7fs-tbZ3-Q">
+</div>
+<div class="absolute bottom-5 left-5 right-5 bg-[#FFFFFF] rounded-2xl p-5 shadow-xl">
+<p class="text-[16px] font-bold text-[#1B2A41] mb-1">Spots fill fast. Call for a free estimate today.</p>
+<a class="inline-flex items-center gap-2 text-[#E8691E] text-[15px] font-bold hover:underline" href="tel:+13096699437">
+<span class="material-symbols-outlined" style="font-size: 18px;">call</span>
+<span>+1 309-669-9437</span>
+</a>
+</div>
+</div>
+<!-- Right: White Rounded Form Card -->
+<div class="lg:col-span-7 bg-[#FFFFFF] rounded-[28px] p-6 md:p-10 shadow-2xl">
+<form class="space-y-4" onsubmit="event.preventDefault(); this.querySelector('button').innerText='Request Sent!';">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" placeholder="Full Name" required="" type="text">
+<input class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" placeholder="Phone Number" required="" type="tel">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<input class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" placeholder="Email Address" required="" type="email">
+<select class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" required="">
+<option value="">Service Type</option>
+<option value="Deep Clean">Deep Clean</option>
+<option value="Move Out Clean">Move Out Clean</option>
+<option value="Move In Clean">Move In Clean</option>
+<option value="Basic Clean">Basic Clean</option>
+<option value="Residential Cleaning">Residential Cleaning</option>
+<option value="Commercial Cleaning">Commercial Cleaning</option>
+<option value="Extra Duties">Extra Duties</option>
+</select>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<select class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" required="">
+<option value="">Property Type</option>
+<option value="House">House</option>
+<option value="Apartment">Apartment</option>
+<option value="Office">Office</option>
+<option value="Other">Other</option>
+</select>
+<input class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" placeholder="Preferred Date" type="date">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<select class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]">
+<option value="">Preferred Time</option>
+<option value="Morning">Morning</option>
+<option value="Afternoon">Afternoon</option>
+<option value="Evening">Evening</option>
+<option value="Flexible">Flexible</option>
+</select>
+<input class="w-full rounded-full border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" placeholder="Address or Zip Code" type="text">
+</div>
+<textarea class="w-full rounded-2xl border-[#EAF2FB] bg-[#F6F9FC] px-5 py-3 text-[15px] text-[#1B2A41] focus:border-[#1B2A41] focus:ring-[#1B2A41]" placeholder="Message (tell us about your space...)" rows="3"></textarea>
+<button class="w-full inline-flex items-center justify-center gap-2 bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold px-8 py-3.5 rounded-full hover:brightness-105 transition-all" type="submit">
+<span>Request Free Estimate</span>
+<span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</button>
+<p class="text-center text-[14px] text-[#4B5565] pt-1">
+            Or call <a class="font-bold text-[#1B2A41] hover:text-[#E8691E] transition-colors" href="tel:+13096699437">+1 309-669-9437</a>
+</p>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. BEFORE AND AFTER GALLERY - #FFFFFF -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#FFFFFF] reveal-on-scroll is-visible" id="gallery">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div>
+<div class="inline-flex items-center gap-1.5 text-[#E8691E] text-[12px] font-bold uppercase tracking-wider mb-2">
+<span class="material-symbols-outlined text-[#E8691E]" style="font-size: 18px;">auto_awesome</span>
+<span>Before &amp; After</span>
+</div>
+<h2 class="section-heading text-[#1B2A41]">
+            See The <span class="text-[#E8691E]">Sunshine</span> Difference
+          </h2>
+<p class="text-[16px] text-[#4B5565] mt-2">
+            Real results from kitchens, bathrooms and empty homes.
+          </p>
+</div>
+<div class="flex items-center gap-3">
+<button aria-label="Previous transformation" class="w-11 h-11 rounded-full border border-[#1B2A41] text-[#1B2A41] flex items-center justify-center hover:bg-[#FDB927] hover:border-[#FDB927] transition-colors" id="ba-prev">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button aria-label="Next transformation" class="w-11 h-11 rounded-full border border-[#1B2A41] text-[#1B2A41] flex items-center justify-center hover:bg-[#FDB927] hover:border-[#FDB927] transition-colors" id="ba-next">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Carousel Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="ba-carousel">
+          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUujeugcxs1-tSKfzpel8IKddrPCSfQWvplOCxO59rTC098OCI_JgjPK1Wue5v_WlesiMX_0kvahUC8A8RqbVl1izbJ44VswV1HIPBfVAqnpxPJ5k4us7P_KfCF5IktC8RG2JC_hLB9v435wHEkqk2iqVYzNH5vzF6HDtJ9ew1WDa_dLPnMYB0g1qmF-Vs8frS9_6Ps6q74Di2uWg45SlVlBsx34wI1iqYLpkUFasTqQ" alt="Bathroom Sink &amp; Faucet After" class="absolute inset-0 w-full h-full object-cover">
+            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCP1Nz67sv_xfyxFaDZA9wFObDXou5hBSuZYYFerVCTgm1Ly0-7OBBNZ8vNljE366_Z5JCRdJ3SmZBkGm4NUL8MCxlRSvq45OmwXel2MQjlK5UfmHLdLmuOk2ZlK80rTuhVQGMApw0-pUsI2GmttT7icdm-9fLBjKMvWEOTGkKwzZJUkVtKVZpPo_2tZtA_lGTfwBgtCdFgix7csGuFxdcqWTbkcHTR55EeCgxEv7C3VA" alt="Bathroom Sink &amp; Faucet Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
+            </div>
+            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
+            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
+            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
+              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
+              </div>
+            </div>
+          </div>
+        
+          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAT6JCBOCPEd27LjsLFe67QUb6fUGKUKO32irJbynJCIucg1HdOXM0tjq1M8TE2_478v12BQGNe5YJ_ciHBpflC3D9FasuaHaT_UCkxX-modJsxttsxanDf0MrN0z_f8aocBmj8W_bmfpfG5Jv2v4IYiir4nR-sQ4MeKLikMy8u6BgwT0ZVlO3TlniW2Q3SoYCOMatLM3NWYWzO_gdLeEIDCKBHv-AZYiMO0fZogNFm8Q" alt="Oven Interior After" class="absolute inset-0 w-full h-full object-cover">
+            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFLidEKgb59AJJzh_WS77RaFKLNzG5zvnBqIKs7oihMTl6_HX_-1NkJcYwH-i7pbSm7Sa-GzT9-yj0yNp3EqLCH5CeFudfi0lnHJ1dKI9O0vICXPTtQ72T3saKFFWcEiu-0uGj1e8fF_eI0VYqAd4Ojy-W0XH03lMBJCyZdFEeS9BYFfD93TTiyPP_0tHCytYKoPePNxl8-3S8-08DVPfC9m4yLToTjarGCPiyFdAIFA" alt="Oven Interior Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
+            </div>
+            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
+            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
+            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
+              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
+              </div>
+            </div>
+          </div>
+        
+          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNnvWXhJrMkoIGhz9qil_9W8iHB48wMf46mWP_IVrj9vGr7c28Wt4KlxjFDytVkTNpB7Gv0SbEoiNb_74tm5jRU2h-MF74co1gXwDwEqBwQfG4Nnr0BxnH1DIz-2oWJtLID_auUi7mSleZSxxbZKq_YmMK-a53_jCodyuAH7HQBiSA0DsnUjHlgQsMzJLsCCzzJRzuN5uuDTCEKxgSFXqyRuHZO96mTPJtUxYxP_jxIQ" alt="Kitchen Stovetop After" class="absolute inset-0 w-full h-full object-cover">
+            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBVKtc2BoAYiRXfRsiR6Hoj5uKkndASHngtK_jWFC_Vqt7dQrgWBH9PE4_0LJfBqc2_r3R3Re_YIaJX2xpm1bTRfUeuOvHrh2Gg6EVCHH8F-NaUO2JcWBp-ZNq1pbQRLVQh14zWuAyp9P8bpDvQvfcritAlUx8UW0bBjYJDrbFBhjqo3kWjJkPSDut_wTDVjvhiOoc77VColku1zVQEhnilHjbaOzqF-wbYpx39olJmA" alt="Kitchen Stovetop Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
+            </div>
+            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
+            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
+            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
+              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
+              </div>
+            </div>
+          </div>
+        </div>
+</div>
+</section>
+<!-- 6. HOW IT WORKS - #1B2A41 -->
+<section class="relative py-16 lg:py-24 px-4 md:px-12 bg-[#1B2A41] text-[#FFFFFF] overflow-hidden reveal-on-scroll is-visible" id="process">
+<img alt="Cleaner standing in a bright clean home" class="absolute inset-0 w-full h-full object-cover opacity-20" src="https://lh3.googleusercontent.com/aida/ALJJyrBThYxT6fLNrMAVA_k8kEp6i7Pg7sGXijc2WZyuihO-vRWL1cj2Jw_XR1pbCQdh-8KLJPUzuuHixoSl3VsmbzGd9mB-zmamKcBAXqcbOXDjdGP-cU2CvIiHmZr3nbV8Hr60pjbcNj9Z4hV-nYyxot77NBW-vyBZXtaLFK9SvrNUsyLcCxhr4AoqG1XrCVIkGrxLoCEObWGCB3i3Tji9PND7LzS0DE-oEkGtJ2gqJcgIaw">
+<div class="relative z-10 max-w-[1440px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<div class="inline-flex items-center gap-1.5 text-[#FDB927] text-[12px] font-bold uppercase tracking-wider mb-2">
+<span class="material-symbols-outlined" style="font-size: 18px;">auto_awesome</span>
+<span>How It Works</span>
+</div>
+<h2 class="section-heading text-[#FFFFFF]">
+          Get a <span class="text-[#FDB927]">Cleaner Space</span> in Four Steps
+        </h2>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+<div class="bg-[#243B55]/90 backdrop-blur-sm border border-[#FFFFFF]/15 rounded-xl p-6">
+<span class="inline-block text-[28px] font-extrabold text-[#FDB927] mb-3">01</span>
+<h3 class="text-[18px] font-bold mb-2">Contact Us</h3>
+<p class="text-[14px] text-[#EAF2FB]">Call or send the form to tell us about your space.</p>
+</div>
+<div class="bg-[#243B55]/90 backdrop-blur-sm border border-[#FFFFFF]/15 rounded-xl p-6">
+<span class="inline-block text-[28px] font-extrabold text-[#FDB927] mb-3">02</span>
+<h3 class="text-[18px] font-bold mb-2">Free Estimate</h3>
+<p class="text-[14px] text-[#EAF2FB]">We review your space and needs with zero obligation.</p>
+</div>
+<div class="bg-[#243B55]/90 backdrop-blur-sm border border-[#FFFFFF]/15 rounded-xl p-6">
+<span class="inline-block text-[28px] font-extrabold text-[#FDB927] mb-3">03</span>
+<h3 class="text-[18px] font-bold mb-2">We Clean</h3>
+<p class="text-[14px] text-[#EAF2FB]">Our cleaner gets to work with care and precision.</p>
+</div>
+<div class="bg-[#243B55]/90 backdrop-blur-sm border border-[#FFFFFF]/15 rounded-xl p-6">
+<span class="inline-block text-[28px] font-extrabold text-[#FDB927] mb-3">04</span>
+<h3 class="text-[18px] font-bold mb-2">Enjoy a Clean Space</h3>
+<p class="text-[14px] text-[#EAF2FB]">Relax in a fresh, spotless home or workplace.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. TESTIMONIALS - #F6F9FC -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#F6F9FC] reveal-on-scroll is-visible">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<div class="inline-flex items-center gap-1.5 text-[#E8691E] text-[12px] font-bold uppercase tracking-wider mb-2">
+<span class="material-symbols-outlined text-[#E8691E]" style="font-size: 18px;">auto_awesome</span>
+<span>Testimonials</span>
+</div>
+<h2 class="section-heading text-[#1B2A41]">
+          Hear What <span class="text-[#E8691E]">Our Clients</span> Say
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<!-- Left Image + Floating Badge -->
+<div class="lg:col-span-5 relative">
+<img alt="Smiling cleaner in a bright clean living room" class="w-full h-80 md:h-96 object-cover rounded-xl shadow-lg" src="https://lh3.googleusercontent.com/aida/ALJJyrDdiWFqb_Fs_bz9ty9GH3-0bg30ZVnM6XNl_Lhot_MNe-13h83gcu2gTt4bVhzJU22_SOiLRWlPDb2WE1_ArogBHhhu8OPxgiul9_4ZqRLvShJThA3BVtMljN5rbFrPM9ETPIB4NNGJzPQWxHcxcFozKyeg9Web8TBIzFyTjpSiL4KAjB0kcqqfdez_akkB7JF6q8V78Ew_pa2cRz72jZoSvOr4BL1Jl54U7fs-tbZ3-Q">
+<div class="absolute bottom-4 left-4 bg-[#FFFFFF] rounded-xl p-4 shadow-xl flex items-center gap-3">
+<div class="flex text-[#FDB927]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
+</div>
+<span class="text-[15px] font-bold text-[#1B2A41]">Our Clients' Feedback</span>
+</div>
+</div>
+<!-- Right Rotating Testimonial Card -->
+<div class="lg:col-span-7 relative">
+<div class="hidden md:block absolute -bottom-4 -right-4 left-6 top-6 bg-[#EAF2FB] rounded-xl z-0"></div>
+<div class="relative z-10 bg-[#FFFFFF] rounded-xl p-8 md:p-10 shadow-xl border border-[#EAF2FB]">
+<div class="flex text-[#FDB927] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-[18px] text-[#1B2A41] mb-6" id="testi-quote">
+              "The team left our home spotless. The kitchen and bathrooms look brand new, and the whole visit was easy and friendly."
+            </p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Sarah M." class="w-12 h-12 rounded-full object-cover" id="testi-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrCorNoqVDppuHtQyEEwRN30_SeCCiyIB7IdPofgtOnLD8V7220Jmdu0oAwIaHAm78qpbrjStHUL-YYwmHwKEhjebJlHB2dcqeaN-NtFWonahhOKzkFd7JQAe2lAVOP84Bn9yx7gjrd99vfXWNnJa1i3OHDbYtJsN6gFQ9-b9fYbhRtRXp7mhlewfwSSMfnTTdfQnZv_Uw1QZGTJvP6GJBjGGi97sPFNMh7Djgil-4D1">
+<div>
+<h4 class="text-[18px] font-bold text-[#1B2A41]" id="testi-name">Sarah M.</h4>
+<span class="text-[14px] text-[#4B5565]" id="testi-service">Deep Clean</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Previous testimonial" class="w-9 h-9 rounded-full border border-[#EAF2FB] text-[#1B2A41] flex items-center justify-center hover:bg-[#FDB927] hover:border-[#FDB927] transition-colors" id="testi-prev">
+<span class="material-symbols-outlined" style="font-size: 18px;">arrow_back</span>
+</button>
+<button aria-label="Next testimonial" class="w-9 h-9 rounded-full border border-[#EAF2FB] text-[#1B2A41] flex items-center justify-center hover:bg-[#FDB927] hover:border-[#FDB927] transition-colors" id="testi-next">
+<span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. CONTACT - #FFFFFF -->
+<section class="py-16 lg:py-24 px-4 md:px-12 bg-[#FFFFFF] reveal-on-scroll is-visible" id="contact">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Left: Sky Blue Details Card -->
+<div class="lg:col-span-5 bg-[#EAF2FB] rounded-[24px] p-8 md:p-10 space-y-6">
+<div>
+<div class="inline-flex items-center gap-1.5 text-[#E8691E] text-[12px] font-bold uppercase tracking-wider mb-2">
+<span class="material-symbols-outlined" style="font-size: 18px;">auto_awesome</span>
+<span>CONTACT US</span>
+</div>
+<h2 class="text-[28px] font-bold text-[#1B2A41]">Visit or Call Us Today</h2>
+</div>
+<div class="space-y-4 text-[16px] text-[#1B2A41]">
+<a class="flex items-center gap-3 hover:text-[#E8691E] transition-colors" href="tel:+13096699437">
+<span class="w-10 h-10 rounded-full bg-[#FFFFFF] text-[#1B2A41] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 20px;">call</span>
+</span>
+<span class="font-semibold">+1 309-669-9437</span>
+</a>
+<a class="flex items-center gap-3 hover:text-[#E8691E] transition-colors" href="mailto:milea36@gmail.com">
+<span class="w-10 h-10 rounded-full bg-[#FFFFFF] text-[#1B2A41] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 20px;">mail</span>
+</span>
+<span class="font-semibold">milea36@gmail.com</span>
+</a>
+<div class="flex items-center gap-3">
+<span class="w-10 h-10 rounded-full bg-[#FFFFFF] text-[#1B2A41] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-size: 20px;">location_on</span>
+</span>
+<span class="font-semibold">Terra Vista, Dunlap, IL 61614</span>
+</div>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold px-6 py-3 rounded-full hover:brightness-105 transition-all" href="https://www.google.com/maps/search/?api=1&amp;query=Terra+Vista+Dunlap+IL+61614" rel="noopener noreferrer" target="_blank">
+<span>Get Directions</span>
+<span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Right: Embedded Google Map -->
+<div class="lg:col-span-7 h-[280px] lg:h-[380px] rounded-[24px] overflow-hidden shadow-md">
+<iframe class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Terra+Vista,+Dunlap,+IL+61614&amp;output=embed" title="Sunshine Cleaning Co. Location in Dunlap, IL"></iframe>
+</div>
+</div>
+</section>
+<!-- 9. FOOTER - #1B2A41 & #111C2E -->
+<footer class="bg-[#1B2A41] text-[#FFFFFF]">
+<div class="max-w-[1440px] mx-auto pt-16 pb-12 px-4 md:px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+<!-- Brand -->
+<div class="space-y-4">
+<img alt="Sunshine Cleaning Co." class="w-20 h-20 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag">
+<p class="text-[14px] text-[#EAF2FB]">
+            Local, reliable cleaning you can count on.
+          </p>
+</div>
+<!-- Quick Links -->
+<div>
+<h4 class="text-[18px] font-bold text-[#FDB927] mb-4">Quick Links</h4>
+<ul class="space-y-2 text-[14px] text-[#EAF2FB]">
+<li><a class="hover:text-[#FDB927] transition-colors" href="#home">Home</a></li>
+<li><a class="hover:text-[#FDB927] transition-colors" href="#about">About</a></li>
+<li><a class="hover:text-[#FDB927] transition-colors" href="#services">Services</a></li>
+<li><a class="hover:text-[#FDB927] transition-colors" href="#gallery">Gallery</a></li>
+<li><a class="hover:text-[#FDB927] transition-colors" href="#process">Process</a></li>
+<li><a class="hover:text-[#FDB927] transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<!-- Services -->
+<div>
+<h4 class="text-[18px] font-bold text-[#FDB927] mb-4">Services</h4>
+<ul class="space-y-2 text-[14px] text-[#EAF2FB]">
+<li>Deep Cleans</li>
+<li>Move Out Cleans</li>
+<li>Move In Cleans</li>
+<li>Basic Cleans</li>
+<li>Residential Cleaning</li>
+<li>Commercial Cleaning</li>
+<li>Extra Duties</li>
+</ul>
+</div>
+<!-- Contact -->
+<div>
+<h4 class="text-[18px] font-bold text-[#FDB927] mb-4">Contact</h4>
+<ul class="space-y-3 text-[14px] text-[#EAF2FB]">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#FDB927]" style="font-size: 18px;">call</span>
+<a class="hover:text-[#FDB927] transition-colors" href="tel:+13096699437">+1 309-669-9437</a>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#FDB927]" style="font-size: 18px;">mail</span>
+<a class="hover:text-[#FDB927] transition-colors" href="mailto:milea36@gmail.com">milea36@gmail.com</a>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[#FDB927] shrink-0" style="font-size: 18px;">location_on</span>
+<span>Terra Vista, Dunlap, IL 61614</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Bottom Bar - #111C2E -->
+<div class="bg-[#111C2E] py-5 px-4 md:px-12">
+<div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] text-[#EAF2FB]/80">
+<p>© 2026 Sunshine Cleaning Co. All rights reserved.</p>
+<p>
+          Designed by
+          <a class="text-[#FDB927] hover:underline font-medium" href="https://www.upwork.com/freelancers/~0141fa257f8ffda830?mp_source=share" rel="noopener noreferrer" target="_blank">
+            Muhammad Mubashir Ali
+          </a>
+</p>
+</div>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+    // 1. Mobile Sidebar
+    const menuOpenBtn = document.getElementById('mobile-menu-open');
+    const menuCloseBtn = document.getElementById('mobile-menu-close');
+    const sidebar = document.getElementById('mobile-sidebar');
+    const overlay = document.getElementById('mobile-sidebar-overlay');
+    const navLinks = document.querySelectorAll('.mobile-nav-link');
+
+    function toggleSidebar(open) {
+      if (open) {
+        overlay.classList.remove('hidden');
+        sidebar.classList.remove('translate-x-full');
+      } else {
+        overlay.classList.add('hidden');
+        sidebar.classList.add('translate-x-full');
+      }
+    }
+    menuOpenBtn.addEventListener('click', () => toggleSidebar(true));
+    menuCloseBtn.addEventListener('click', () => toggleSidebar(false));
+    overlay.addEventListener('click', () => toggleSidebar(false));
+    navLinks.forEach(link => link.addEventListener('click', () => toggleSidebar(false)));
+
+    // 2. Sticky #1B2A41 Navbar on Scroll
+    const mainNavbar = document.getElementById('main-navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) {
+        mainNavbar.classList.add('fixed', 'top-0', 'left-0', 'right-0', 'shadow-lg');
+        mainNavbar.classList.remove('relative');
+      } else {
+        mainNavbar.classList.remove('fixed', 'top-0', 'left-0', 'right-0', 'shadow-lg');
+        mainNavbar.classList.add('relative');
+      }
+    });
+
+    // 3. Before & After Gallery Carousel + Draggable Divider
+    const baData = [
+      { before: "https://lh3.googleusercontent.com/aida/ALJJyrCP1Nz67sv_xfyxFaDZA9wFObDXou5hBSuZYYFerVCTgm1Ly0-7OBBNZ8vNljE366_Z5JCRdJ3SmZBkGm4NUL8MCxlRSvq45OmwXel2MQjlK5UfmHLdLmuOk2ZlK80rTuhVQGMApw0-pUsI2GmttT7icdm-9fLBjKMvWEOTGkKwzZJUkVtKVZpPo_2tZtA_lGTfwBgtCdFgix7csGuFxdcqWTbkcHTR55EeCgxEv7C3VA", after: "https://lh3.googleusercontent.com/aida/ALJJyrAUujeugcxs1-tSKfzpel8IKddrPCSfQWvplOCxO59rTC098OCI_JgjPK1Wue5v_WlesiMX_0kvahUC8A8RqbVl1izbJ44VswV1HIPBfVAqnpxPJ5k4us7P_KfCF5IktC8RG2JC_hLB9v435wHEkqk2iqVYzNH5vzF6HDtJ9ew1WDa_dLPnMYB0g1qmF-Vs8frS9_6Ps6q74Di2uWg45SlVlBsx34wI1iqYLpkUFasTqQ", label: "Bathroom Sink & Faucet" },
+      { before: "https://lh3.googleusercontent.com/aida/ALJJyrAFLidEKgb59AJJzh_WS77RaFKLNzG5zvnBqIKs7oihMTl6_HX_-1NkJcYwH-i7pbSm7Sa-GzT9-yj0yNp3EqLCH5CeFudfi0lnHJ1dKI9O0vICXPTtQ72T3saKFFWcEiu-0uGj1e8fF_eI0VYqAd4Ojy-W0XH03lMBJCyZdFEeS9BYFfD93TTiyPP_0tHCytYKoPePNxl8-3S8-08DVPfC9m4yLToTjarGCPiyFdAIFA", after: "https://lh3.googleusercontent.com/aida/ALJJyrAT6JCBOCPEd27LjsLFe67QUb6fUGKUKO32irJbynJCIucg1HdOXM0tjq1M8TE2_478v12BQGNe5YJ_ciHBpflC3D9FasuaHaT_UCkxX-modJsxttsxanDf0MrN0z_f8aocBmj8W_bmfpfG5Jv2v4IYiir4nR-sQ4MeKLikMy8u6BgwT0ZVlO3TlniW2Q3SoYCOMatLM3NWYWzO_gdLeEIDCKBHv-AZYiMO0fZogNFm8Q", label: "Oven Interior" },
+      { before: "https://lh3.googleusercontent.com/aida/ALJJyrCBVKtc2BoAYiRXfRsiR6Hoj5uKkndASHngtK_jWFC_Vqt7dQrgWBH9PE4_0LJfBqc2_r3R3Re_YIaJX2xpm1bTRfUeuOvHrh2Gg6EVCHH8F-NaUO2JcWBp-ZNq1pbQRLVQh14zWuAyp9P8bpDvQvfcritAlUx8UW0bBjYJDrbFBhjqo3kWjJkPSDut_wTDVjvhiOoc77VColku1zVQEhnilHjbaOzqF-wbYpx39olJmA", after: "https://lh3.googleusercontent.com/aida/ALJJyrCNnvWXhJrMkoIGhz9qil_9W8iHB48wMf46mWP_IVrj9vGr7c28Wt4KlxjFDytVkTNpB7Gv0SbEoiNb_74tm5jRU2h-MF74co1gXwDwEqBwQfG4Nnr0BxnH1DIz-2oWJtLID_auUi7mSleZSxxbZKq_YmMK-a53_jCodyuAH7HQBiSA0DsnUjHlgQsMzJLsCCzzJRzuN5uuDTCEKxgSFXqyRuHZO96mTPJtUxYxP_jxIQ", label: "Kitchen Stovetop" },
+      { before: "https://lh3.googleusercontent.com/aida/ALJJyrA7PO4K8wQ-Uxa2HnOqK7wg1Txcl7N3BSKf9JDMIRTa2ml92Elf3jGRthIMNJPpNXcJhT8S1VTW36tqnVZkZR3mG_IPxAb_mY301cQL2ok3pX9rTlolpAkc4p0dG3a63sV0IzvOHj6QQanEA3cZK1hwa7zS1nObfsRgxZT4QNR6rdcufKhHN-IYN9YF-2lMG7RhwYTrMCvxB-ddBaOn0grfWs8PMWIlTFSsIUHjzeY87A", after: "https://lh3.googleusercontent.com/aida/ALJJyrBeKOBv178LQlGasogUpM7j95z9nhx1PJO6Rc_hWJqkcR2URteBLO00MLdonUPXVOh7JLUYIn1bQwYTAmcaB_icGh0KNBAzR8b3cgt9b9mXXG0FZ5SegakemADBsjYGA3Wl_dXbA5L6z9RGF-GogLoeabV6TsaGs2LdbkVPy7LA7oVFRyEIXRSi3d1_NVN-2dbd2-T2my0Azyc6RIM9-eaFzelmjyNcHHZeA35bqCjbYA", label: "Shower Glass" },
+      { before: "https://lh3.googleusercontent.com/aida/ALJJyrBqqOr8h4IKyhvxhWRyCmlIfuT1_STRtpmwcNX44U82mENs2pxkWNFPlRY-kOuV_4sojX7am0elRTLCTdNWqiVJh48XqdrXszOzcD_IpBgGBtXkVShKKOGujO4MGoLbxmbV1qzwoBLxNl1hgWuHtZJ2HRN08ExHeHwU0x39pRToHF6885vngaULCtDXiTGeYZP09o-xDDQA9rqQvDovLm-LJpxlrUlAi1ba4psgIw2SCQ", after: "https://lh3.googleusercontent.com/aida/ALJJyrANSpTnXSJAQmTax_dO745oi5qmUjqWXFnlS9MrCIZmU6mhfEIyJxl3NJ2kveHLn0bwOXbFPa18Dl_jznR_NmItWr-b09EQq9MvJ0zVNjBCds65TTvxcI4MuAL02k1qNyVckisd1N-NLuT_F1mTI87Cqk3OCXi5xAuBk4P-YRy42lDQPUJBKIgWGxui1Uks81yzuPNyaEH6ziqF7aCNoMhZtLoK-qg3_TACAF5kornkgA", label: "Empty Room" }
+    ];
+    let baStart = 0;
+    const baCarousel = document.getElementById('ba-carousel');
+
+    function getVisibleCount() {
+      if (window.innerWidth >= 1024) return 3;
+      if (window.innerWidth >= 768) return 2;
+      return 1;
+    }
+
+    function renderBaCarousel() {
+      const count = getVisibleCount();
+      let html = '';
+      for (let i = 0; i < count; i++) {
+        const item = baData[(baStart + i) % baData.length];
+        html += `
+          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
+            <img src="${item.after}" alt="${item.label} After" class="absolute inset-0 w-full h-full object-cover">
+            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
+              <img src="${item.before}" alt="${item.label} Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
+            </div>
+            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
+            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
+            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
+              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+      baCarousel.innerHTML = html;
+
+      document.querySelectorAll('.ba-slider-container').forEach(container => {
+        const beforeWrap = container.querySelector('.ba-before-wrap');
+        const handle = container.querySelector('.ba-handle');
+        let dragging = false;
+
+        const updatePos = (clientX) => {
+          const rect = container.getBoundingClientRect();
+          let pct = ((clientX - rect.left) / rect.width) * 100;
+          pct = Math.max(5, Math.min(95, pct));
+          beforeWrap.style.width = pct + '%';
+          handle.style.left = pct + '%';
+        };
+
+        handle.addEventListener('mousedown', () => dragging = true);
+        handle.addEventListener('touchstart', () => dragging = true, { passive: true });
+        window.addEventListener('mouseup', () => dragging = false);
+        window.addEventListener('touchend', () => dragging = false);
+        container.addEventListener('mousemove', (e) => { if (dragging) updatePos(e.clientX); });
+        container.addEventListener('touchmove', (e) => { if (dragging) updatePos(e.touches[0].clientX); }, { passive: true });
+      });
+    }
+
+    document.getElementById('ba-prev').addEventListener('click', () => {
+      baStart = (baStart - 1 + baData.length) % baData.length;
+      renderBaCarousel();
+    });
+    document.getElementById('ba-next').addEventListener('click', () => {
+      baStart = (baStart + 1) % baData.length;
+      renderBaCarousel();
+    });
+    window.addEventListener('resize', renderBaCarousel);
+    renderBaCarousel();
+
+    // 4. Testimonials Rotator
+    const testiData = [
+      {
+        quote: '"The team left our home spotless. The kitchen and bathrooms look brand new, and the whole visit was easy and friendly."',
+        name: "Sarah M.",
+        service: "Deep Clean",
+        avatar: "https://lh3.googleusercontent.com/aida/ALJJyrCorNoqVDppuHtQyEEwRN30_SeCCiyIB7IdPofgtOnLD8V7220Jmdu0oAwIaHAm78qpbrjStHUL-YYwmHwKEhjebJlHB2dcqeaN-NtFWonahhOKzkFd7JQAe2lAVOP84Bn9yx7gjrd99vfXWNnJa1i3OHDbYtJsN6gFQ9-b9fYbhRtRXp7mhlewfwSSMfnTTdfQnZv_Uw1QZGTJvP6GJBjGGi97sPFNMh7Djgil-4D1"
+      },
+      {
+        quote: '"We booked a move out clean and it was done carefully and on time. Every room was ready for the next tenant."',
+        name: "James R.",
+        service: "Move Out Clean",
+        avatar: "https://lh3.googleusercontent.com/aida/ALJJyrCWfB-jv2-lxFxIYY6ileGXmGvdkvu0DBLqr7gylyoyFnMZFuaNVcvWGyGDI4VpHbx5E5tDVAFDCaTw-C0mC2ClLZdAsoKKeT944J22qBrp20dcPXSVraqowMNmEFhijKGm6WR_Bu_XJilE_VkvK7xByhg-muwnnWhr3zeHsuwiq3jgevI7g769qg6yqudZPhMl05_Y0gaiy9Ets4ilAUP4mqt-5pejXDJ8XkcCFO9TIw"
+      },
+      {
+        quote: '"Our office has never looked better. Reliable, polite and very thorough every single time."',
+        name: "Karen L.",
+        service: "Commercial Cleaning",
+        avatar: "https://lh3.googleusercontent.com/aida/ALJJyrCVTU80knyd8EgBGbfiwT8vIdA5QJbFCdUkoVyCDOE0bensCIJNJGHkP7TpVLHNlcZrzrWYWDzXKvulD_dCw1wSU6fhqhJ98j7ATmiXlsrLKfKzPWJkB6xIWgZdLl93PGbpWDr_og9uUL7osYrGpBmKKVZl1521cQIIg_d_vBSnyagiiTEuxZb6vnIxUs4wAfricFrk7yV4BdwrmyB8v1yIrYMWvx9tTQN7_fyIpZ2YJw"
+      }
+    ];
+    let testiIdx = 0;
+    function setTesti(i) {
+      testiIdx = i;
+      document.getElementById('testi-quote').textContent = testiData[i].quote;
+      document.getElementById('testi-name').textContent = testiData[i].name;
+      document.getElementById('testi-service').textContent = testiData[i].service;
+      document.getElementById('testi-avatar').src = testiData[i].avatar;
+    }
+    document.getElementById('testi-prev').addEventListener('click', () => setTesti((testiIdx - 1 + testiData.length) % testiData.length));
+    document.getElementById('testi-next').addEventListener('click', () => setTesti((testiIdx + 1) % testiData.length));
+
+    // 5. Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+  </script>
+
+
+
+
+
+
+<grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration></body></html>
