@@ -125,9 +125,13 @@
       opacity: 1;
       transform: translateY(0);
     }
+    @keyframes navSlideDown { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+    #main-navbar.fixed { animation: navSlideDown 0.3s ease-out; }
     .ba-slider-container {
       user-select: none;
+      -webkit-user-select: none;
       touch-action: pan-y;
+      -webkit-tap-highlight-color: transparent;
     }
   </style>
 <style>#main-navbar.fixed { height: 68px !important; } #main-navbar.fixed img { width: 52px !important; height: 52px !important; } @media (min-width: 1024px) { #main-navbar.fixed { height: 80px !important; } #main-navbar.fixed img { width: 64px !important; height: 64px !important; } } .hero-person-mask { -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 100%); mask-composite: intersect; } .hero-person-desktop { height: 86%; aspect-ratio: 4 / 5; } .hero-disc-desktop { height: 115%; aspect-ratio: 1 / 1; } .hero-person-mobile { width: min(94vw, 50svh); height: min(94vw, 50svh); } .hero-disc-mobile { width: calc(1.45 * min(94vw, 50svh)); height: calc(1.45 * min(94vw, 50svh)); } @media (min-width: 768px) and (max-width: 1023px) { .hero-person-mobile { width: min(78vw, 50svh); height: min(78vw, 50svh); } .hero-disc-mobile { width: calc(1.45 * min(78vw, 50svh)); height: calc(1.45 * min(78vw, 50svh)); } }</style><style>@media print{.gr_no_print, :host(.gr_no_print), [data-grammarly-part]{display:none !important}}.f1l1o3bf{font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif, Arial;font-style:normal;font-weight:400}.f1l1o3bf button, .f1l1o3bf input, .f1l1o3bf textarea{font-family:inherit}.f1i95ii3{border-top:0.5px solid var(--origin-color-border-base-subdued)}.f1a8rywe{min-width:0}.f1mpvv25{min-width:100%;width:0}.fjz5tje{-moz-appearance:none;-webkit-appearance:none;appearance:none;background:none;border:none;color:var(--origin-color-text-base-default);cursor:pointer;font:inherit;letter-spacing:inherit;padding:0;text-decoration:underline;text-underline-position:from-font}.f1h70aqx{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden;width:200px}.f1lwxb0v{aspect-ratio:176 / 132;background:var(--origin-color-background-base-subdued) url("chrome-extension://kbfnbcaeplbcioakkpcpgfkobkghlhen/src/images/573410b5b74f0e2b/inline-go-onboarding-welcoming-card.svg") center / contain no-repeat;border-radius:var(--origin-radius-3);width:100%}@keyframes f1xlrmat{0%,100%{fill:var(--origin-purple-40)}20%{fill:var(--origin-blue-40)}40%{fill:var(--origin-teal-40)}60%{fill:var(--origin-green-40)}80%{fill:var(--origin-orange-40)}}.f10wkw6u{display:inline-flex}.f1hl6kb5 svg[data-icon] path{animation:f1xlrmat 3s linear infinite}@media (prefers-reduced-motion: reduce){.f1hl6kb5 svg[data-icon] path{animation:none;fill:var(--origin-purple-40)}}.fmq2x1j{align-items:center;align-self:stretch;background-color:var(--origin-color-background-base-default);box-sizing:border-box;justify-content:flex-start;padding:8px 8px 8px 16px;transition:min-width 150ms cubic-bezier(0.05, 0.6, 0, 1), max-width 150ms cubic-bezier(0.05, 0.6, 0, 1), height 150ms cubic-bezier(0.05, 0.6, 0, 1)}.fmq2x1j .origin-text-field{min-width:60px !important}.fmq2x1j .origin-text-field-container{outline:unset !important}.f1l341kl{flex-grow:1;min-width:0;overflow:hidden;transition:width 0.2s ease, opacity 0.15s ease}.f16j9z5c{flex-shrink:0}.fqfe0y8{align-items:center;display:flex;flex-shrink:0;justify-content:center}.f6s1ra9{color:var(--origin-color-text-base-subdued);font-size:12px;line-height:30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fsdve5q{border:unset !important;font-size:12px !important;height:30px !important;padding:0 !important}.f1y7tzm9{border-radius:50%;flex-shrink:0;height:30px;width:30px}.fkqitdh{font-size:12px;padding-right:16px;pointer-events:none;position:absolute;visibility:hidden;white-space:pre}.fa7ohrq{background:transparent;border:none;border-top-left-radius:20px;border-top-right-radius:20px;display:block;overflow:hidden;vertical-align:top}.f1lzxbh5{transform:none}.f2iyhnc{--ease-out:cubic-bezier(0, 0.8, 0.2, 1)}.f1c6kbrm{height:0;overflow:hidden;pointer-events:none;width:0}.fkiiwe1{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);box-sizing:content-box;display:flex;flex-direction:column;min-width:200px;overflow:hidden;transition:width 300ms cubic-bezier(0, 0.8, 0.2, 1), height 300ms cubic-bezier(0, 0.8, 0.2, 1)}.f1mgyl9u{position:relative}.fkxp4c0{background:transparent !important;border:none !important;border-radius:0 !important;border-top:0.5px solid var(--origin-color-border-base-subdued) !important;box-shadow:none !important;box-sizing:border-box;min-width:200px;width:-moz-max-content;width:max-content}.f1w5w47h{position:absolute;right:8px;top:50%;transform:translateY(-50%);z-index:1}.fhbth78{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden}.f15s28ju{box-sizing:border-box;max-height:calc(100vh - 200px);overflow-y:auto}.f15s28ju button[role="menuitem"]{flex-shrink:0}.fcym66q{min-width:100%;width:-moz-max-content;width:max-content}@keyframes fdtsqc5{to{opacity:0.6}}.fd2y4zu{display:inline-flex;position:absolute;right:4px;top:50%;transform:translateY(-50%);visibility:hidden}.fd2y4zu[data-pinned]{visibility:visible}.f5teku[data-pinned]{background-color:var(--origin-color-background-neutral-subdued)}.f5teku[aria-busy="true"]{animation:fdtsqc5 0s 300ms forwards}.fcj68y6{position:relative}.fcj68y6:hover .fd2y4zu, .fcj68y6:focus-within .fd2y4zu{visibility:visible}.fpgq9hd [role="menuitem"]:not([data-menu-pin]){padding-right:calc(var(--origin-size-control-small) + 4px + 8px)}.fpgq9hd:hover [role="menuitem"]:not([data-menu-pin]):not(:disabled), .fpgq9hd:focus-within [role="menuitem"]:not([data-menu-pin]){background:var(--origin-color-fill-hover-default)}@keyframes f1gwuh0p{from{opacity:0}to{opacity:1}}.fvrf9c6{animation:f1gwuh0p 0.2s cubic-bezier(0.1, 0.65, 0.2, 1) forwards;max-width:-moz-fit-content;max-width:fit-content;opacity:0}.f1xouhq2{background:transparent !important;cursor:default !important;max-width:100%;padding:0 !important;width:100%}.f1xouhq2 > span{display:flex;flex:1 1 auto}.f1xouhq2 > span > .gds-box{display:flex;flex:1 1 auto;padding-bottom:0 !important;padding-top:0 !important}.f1xouhq2 > span > .gds-box > .gds-flex{flex:1 1 auto}.f1xouhq2 button path{--origin-color-menu-icon-hover:currentColor !important}.f1xouhq2:focus .f1446dei{background:var(--origin-color-button-tertiary-fill-hover)}</style><style>@media print{.gr_no_print, :host(.gr_no_print), [data-grammarly-part]{display:none !important}}.f1l1o3bf{font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif, Arial;font-style:normal;font-weight:400}.f1l1o3bf button, .f1l1o3bf input, .f1l1o3bf textarea{font-family:inherit}.f1i95ii3{border-top:0.5px solid var(--origin-color-border-base-subdued)}.f1a8rywe{min-width:0}.f1mpvv25{min-width:100%;width:0}.fjz5tje{-moz-appearance:none;-webkit-appearance:none;appearance:none;background:none;border:none;color:var(--origin-color-text-base-default);cursor:pointer;font:inherit;letter-spacing:inherit;padding:0;text-decoration:underline;text-underline-position:from-font}.f1h70aqx{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden;width:200px}.f1lwxb0v{aspect-ratio:176 / 132;background:var(--origin-color-background-base-subdued) url("chrome-extension://kbfnbcaeplbcioakkpcpgfkobkghlhen/src/images/573410b5b74f0e2b/inline-go-onboarding-welcoming-card.svg") center / contain no-repeat;border-radius:var(--origin-radius-3);width:100%}@keyframes f1xlrmat{0%,100%{fill:var(--origin-purple-40)}20%{fill:var(--origin-blue-40)}40%{fill:var(--origin-teal-40)}60%{fill:var(--origin-green-40)}80%{fill:var(--origin-orange-40)}}.f10wkw6u{display:inline-flex}.f1hl6kb5 svg[data-icon] path{animation:f1xlrmat 3s linear infinite}@media (prefers-reduced-motion: reduce){.f1hl6kb5 svg[data-icon] path{animation:none;fill:var(--origin-purple-40)}}.fmq2x1j{align-items:center;align-self:stretch;background-color:var(--origin-color-background-base-default);box-sizing:border-box;justify-content:flex-start;padding:8px 8px 8px 16px;transition:min-width 150ms cubic-bezier(0.05, 0.6, 0, 1), max-width 150ms cubic-bezier(0.05, 0.6, 0, 1), height 150ms cubic-bezier(0.05, 0.6, 0, 1)}.fmq2x1j .origin-text-field{min-width:60px !important}.fmq2x1j .origin-text-field-container{outline:unset !important}.f1l341kl{flex-grow:1;min-width:0;overflow:hidden;transition:width 0.2s ease, opacity 0.15s ease}.f16j9z5c{flex-shrink:0}.fqfe0y8{align-items:center;display:flex;flex-shrink:0;justify-content:center}.f6s1ra9{color:var(--origin-color-text-base-subdued);font-size:12px;line-height:30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fsdve5q{border:unset !important;font-size:12px !important;height:30px !important;padding:0 !important}.f1y7tzm9{border-radius:50%;flex-shrink:0;height:30px;width:30px}.fkqitdh{font-size:12px;padding-right:16px;pointer-events:none;position:absolute;visibility:hidden;white-space:pre}.fa7ohrq{background:transparent;border:none;border-top-left-radius:20px;border-top-right-radius:20px;display:block;overflow:hidden;vertical-align:top}.f1lzxbh5{transform:none}.f2iyhnc{--ease-out:cubic-bezier(0, 0.8, 0.2, 1)}.f1c6kbrm{height:0;overflow:hidden;pointer-events:none;width:0}.fkiiwe1{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);box-sizing:content-box;display:flex;flex-direction:column;min-width:200px;overflow:hidden;transition:width 300ms cubic-bezier(0, 0.8, 0.2, 1), height 300ms cubic-bezier(0, 0.8, 0.2, 1)}.f1mgyl9u{position:relative}.fkxp4c0{background:transparent !important;border:none !important;border-radius:0 !important;border-top:0.5px solid var(--origin-color-border-base-subdued) !important;box-shadow:none !important;box-sizing:border-box;min-width:200px;width:-moz-max-content;width:max-content}.f1w5w47h{position:absolute;right:8px;top:50%;transform:translateY(-50%);z-index:1}.fhbth78{background-color:var(--origin-color-background-base-default);border:1px solid var(--origin-color-border-base-subdued);border-radius:20px;box-shadow:var(--origin-elevation-base-low);overflow:hidden}.f15s28ju{box-sizing:border-box;max-height:calc(100vh - 200px);overflow-y:auto}.f15s28ju button[role="menuitem"]{flex-shrink:0}.fcym66q{min-width:100%;width:-moz-max-content;width:max-content}@keyframes fdtsqc5{to{opacity:0.6}}.fd2y4zu{display:inline-flex;position:absolute;right:4px;top:50%;transform:translateY(-50%);visibility:hidden}.fd2y4zu[data-pinned]{visibility:visible}.f5teku[data-pinned]{background-color:var(--origin-color-background-neutral-subdued)}.f5teku[aria-busy="true"]{animation:fdtsqc5 0s 300ms forwards}.fcj68y6{position:relative}.fcj68y6:hover .fd2y4zu, .fcj68y6:focus-within .fd2y4zu{visibility:visible}.fpgq9hd [role="menuitem"]:not([data-menu-pin]){padding-right:calc(var(--origin-size-control-small) + 4px + 8px)}.fpgq9hd:hover [role="menuitem"]:not([data-menu-pin]):not(:disabled), .fpgq9hd:focus-within [role="menuitem"]:not([data-menu-pin]){background:var(--origin-color-fill-hover-default)}@keyframes f1gwuh0p{from{opacity:0}to{opacity:1}}.fvrf9c6{animation:f1gwuh0p 0.2s cubic-bezier(0.1, 0.65, 0.2, 1) forwards;max-width:-moz-fit-content;max-width:fit-content;opacity:0}.f1xouhq2{background:transparent !important;cursor:default !important;max-width:100%;padding:0 !important;width:100%}.f1xouhq2 > span{display:flex;flex:1 1 auto}.f1xouhq2 > span > .gds-box{display:flex;flex:1 1 auto;padding-bottom:0 !important;padding-top:0 !important}.f1xouhq2 > span > .gds-box > .gds-flex{flex:1 1 auto}.f1xouhq2 button path{--origin-color-menu-icon-hover:currentColor !important}.f1xouhq2:focus .f1446dei{background:var(--origin-color-button-tertiary-fill-hover)}</style><style id="hero-rebuild-styles">.hero-heading-desktop{font-size:clamp(38px,4vw,60px);line-height:1.08;font-weight:800}.hero-heading-mobile{font-size:clamp(30px,8.4vw,40px);line-height:1.1;font-weight:800}@media (min-width:768px) and (max-width:1023px){.hero-heading-mobile{font-size:clamp(36px,5.6vw,52px)}}@media (max-width:479px){.hero-checks-mobile{display:none}}.hero-seamless-mask{-webkit-mask-image:linear-gradient(to right,transparent 0%,black 7%,black 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 7%,black 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,black 7%,black 93%,transparent 100%),linear-gradient(to bottom,transparent 0%,black 7%,black 100%);mask-composite:intersect}.hero-desktop-square{height:100%;max-height:56vw;aspect-ratio:1/1}</style></head>
@@ -154,10 +158,11 @@
 </div>
 </div>
 <!-- 2. NAVBAR INSIDE HERO -->
+<div class="relative z-40 w-full h-[76px] md:h-[88px] lg:h-[104px] shrink-0" id="navbar-slot">
 <header class="relative z-40 w-full h-[76px] md:h-[88px] lg:h-[104px] shrink-0 transition-all duration-300 bg-[#1C2E46]" id="main-navbar">
 <nav class="max-w-[1440px] h-full mx-auto px-4 md:px-12 flex items-center justify-between gap-4">
 <a class="flex items-center shrink-0" href="#home">
-<img alt="Sunshine Cleaning Co. Logo" class="w-[60px] h-[60px] md:w-[72px] md:h-[72px] lg:w-[84px] lg:h-[84px] rounded-full object-cover border-2 border-[#FFFFFF] transition-all duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag">
+<img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag'" alt="Sunshine Cleaning Co. Logo" class="w-[60px] h-[60px] md:w-[72px] md:h-[72px] lg:w-[84px] lg:h-[84px] rounded-full object-cover border-2 border-[#FFFFFF] transition-all duration-300" src="images/logo.png">
 </a>
 <!-- Desktop Nav Links -->
 <div class="hidden lg:flex items-center gap-7 text-[15px] font-medium">
@@ -188,15 +193,16 @@
 </button>
 </nav>
 </header>
+</div>
 <!-- 3. HERO CONTENT -->
-<div class="relative flex-1 min-h-0 w-full overflow-hidden"><svg aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.05]" fill="none" preserveAspectRatio="none" viewBox="0 0 1200 700"><circle cx="150" cy="120" r="320" stroke="#ffffff" stroke-width="1.5"></circle><circle cx="150" cy="120" r="460" stroke="#ffffff" stroke-width="1"></circle><path d="M-80 580 Q 320 340 720 620" stroke="#ffffff" stroke-width="1.5"></path></svg><div class="hidden lg:flex max-w-[1440px] h-full mx-auto px-12 items-center justify-between relative z-10"><div class="flex flex-col items-start text-left max-w-[700px] gap-5 z-20"><p class="anim-fade-up text-[12px] uppercase tracking-[0.14em] text-[#EAF2FB] font-bold">WELCOME TO SUNSHINE CLEANING CO.</p><h1 class="anim-fade-up anim-delay-1 hero-heading-desktop text-[#FFFFFF]"><span class="block whitespace-nowrap">A Cleaner Space,</span><span class="block whitespace-nowrap text-[#FDB927]">A Brighter Day</span></h1><p class="anim-fade-up anim-delay-2 text-[16px] leading-[1.6] text-[#FFFFFF]/80 max-w-[520px]">Sunshine Cleaning Co. takes care of deep cleans, move in and move out cleans and everyday cleaning for homes and businesses in Dunlap, Illinois. Call or request your free estimate today, because spots fill fast.</p><div class="anim-fade-up anim-delay-2 flex flex-wrap items-center gap-6 text-[#FFFFFF] text-[16px] font-medium"><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Professional</span></span><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Friendly</span></span><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Convenient</span></span></div><div class="anim-fade-up anim-delay-3 flex items-center gap-4 pt-1"><a class="inline-flex items-center gap-2 bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold px-6 py-3.5 rounded-full hover:brightness-105 hover:-translate-y-0.5 transition-all duration-200" href="#contact"><span>GET A FREE ESTIMATE</span><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 18px;">arrow_forward</span></a><a class="inline-flex items-center gap-2 border-2 border-[#FFFFFF] text-[#FFFFFF] text-[15px] font-bold px-6 py-3.5 rounded-full hover:bg-[#FDB927] hover:text-[#1B2A41] hover:border-[#FDB927] hover:-translate-y-0.5 transition-all duration-200" href="tel:+13096699437"><span>CALL NOW</span><span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span></a></div></div><div class="hero-desktop-square self-end relative flex items-end justify-end shrink-0 z-10"><picture class="anim-cleaner block w-full h-full"><source media="(min-width:1024px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuDXeXDIA10PRHvlZQNC8M86ZG2pY-8YvsXig4ReQ-llDKnzr3XYQYVGQpgW4pnqYzCqU5mipbH4rXGcDf0kb_NXlpH_HWl0xN9NIMQnRHw6d3Manc_LZUmbzJwpHc3pp-SM-7U77cvZg_WBk1Fa4X2MD8r8QsvXrq2FJAhKrsAK4f99RYVjINaftbImYjRP70lBIXZZCWSJ_gGZL3j8W5yiBJ6S9af81T4lEVw45ZUN"><source media="(min-width:768px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuCciFnESSgyXKDmrgK4PMFJCc0UL6RlvD8b2GwV70_eTSB_MeVsAi4LyoTQgmElna_CUT2SCrXZkar2bMChmf10ED3ObiNILDCnOY5AKxPe0YrrOdlRf6hXod1549ILvAXrRrqCtTVXGgSk6ZMD6MGKXx2okaShFzNFyeP-LUMpBD7Y1Y_2rBWTjRSNIW0QEg0rBoWI_Ibk-kAyjNWrDwpxzmE2CsizYYKgsHsOsUQc"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd7UWXZZUjkxXTqEcH4MNOBNUAFOvSDWlTj5pb5EdTzbj1otqZqTdG8ZDjvV5n025LFfSf2RpPKEKagm_CWgXgVGPj4n3409H2jyLNZUqjxHWTLAqJwDmivJr4ABLPPcDlLCXWV3T2eumzrlzXPE7MoKMU5WHssDDlIGyhkYxwJxwKgnrzm7_Vn_qfEE-Im9k1ALiBoDjE8FCB4Oqg-LM5J03nF-9LamDcS3h1ttL7" alt="Smiling Sunshine Cleaning Co. cleaner" width="896" height="1200" class="hero-seamless-mask w-full h-full" style="display: block; object-fit: contain; object-position: bottom center; color: transparent; font-size: 0;"></picture><div class="anim-badge absolute left-[22%] bottom-[18%] bg-[#FFFFFF] rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-3 z-30"><div class="w-9 h-9 rounded-full bg-[#EAF2FB] text-[#E8691E] flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 18px;">request_quote</span></div><div class="leading-tight text-left"><span class="block text-[15px] font-bold text-[#1B2A41]">Free Estimates</span><span class="block text-[12px] text-[#4B5565]">Call today</span></div></div></div></div><div class="lg:hidden flex flex-col h-full w-full px-4 sm:px-8 relative z-10"><div class="shrink-0 pt-6 pb-0 flex flex-col items-start text-left gap-4"><p class="anim-fade-up text-[11px] sm:text-[12px] uppercase tracking-[0.12em] text-[#EAF2FB] font-bold">WELCOME TO SUNSHINE CLEANING CO.</p><h1 class="anim-fade-up anim-delay-1 hero-heading-mobile text-[#FFFFFF]"><span class="block md:whitespace-nowrap">A Cleaner Space,</span><span class="block md:whitespace-nowrap text-[#FDB927]">A Brighter Day</span></h1><p class="anim-fade-up anim-delay-2 text-[14px] sm:text-[15px] leading-[1.5] text-[#FFFFFF]/80 w-full">Sunshine Cleaning Co. takes care of deep cleans, move in and move out cleans and everyday cleaning for homes and businesses in Dunlap, Illinois. Call or request your free estimate today, because spots fill fast.</p><div class="hero-checks-mobile anim-fade-up anim-delay-2 flex flex-wrap items-center gap-4 sm:gap-5 text-[#FFFFFF] text-[13px] sm:text-[15px] font-medium"><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Professional</span></span><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Friendly</span></span><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Convenient</span></span></div><div class="anim-fade-up anim-delay-3 grid grid-cols-2 gap-2.5 w-full md:max-w-[420px]"><a class="inline-flex items-center justify-center gap-1.5 bg-[#FDB927] text-[#1B2A41] text-[12px] sm:text-[14px] font-bold px-3 py-2.5 sm:py-3 rounded-full" href="#contact"><span>GET A FREE ESTIMATE</span><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 16px;">arrow_forward</span></a><a class="inline-flex items-center justify-center gap-1.5 border-2 border-[#FFFFFF] text-[#FFFFFF] text-[12px] sm:text-[14px] font-bold px-3 py-2.5 sm:py-3 rounded-full" href="tel:+13096699437"><span>CALL NOW</span><span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span></a></div></div><div class="flex-1 min-h-0 mt-6 md:mt-8 flex items-end justify-center relative"><div class="relative h-full max-w-[100vw] flex items-end justify-center"><picture class="anim-cleaner block h-full w-auto max-w-[100vw]"><source media="(min-width:1024px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuDXeXDIA10PRHvlZQNC8M86ZG2pY-8YvsXig4ReQ-llDKnzr3XYQYVGQpgW4pnqYzCqU5mipbH4rXGcDf0kb_NXlpH_HWl0xN9NIMQnRHw6d3Manc_LZUmbzJwpHc3pp-SM-7U77cvZg_WBk1Fa4X2MD8r8QsvXrq2FJAhKrsAK4f99RYVjINaftbImYjRP70lBIXZZCWSJ_gGZL3j8W5yiBJ6S9af81T4lEVw45ZUN"><source media="(min-width:768px)" srcset="https://lh3.googleusercontent.com/aida-public/AB6AXuCciFnESSgyXKDmrgK4PMFJCc0UL6RlvD8b2GwV70_eTSB_MeVsAi4LyoTQgmElna_CUT2SCrXZkar2bMChmf10ED3ObiNILDCnOY5AKxPe0YrrOdlRf6hXod1549ILvAXrRrqCtTVXGgSk6ZMD6MGKXx2okaShFzNFyeP-LUMpBD7Y1Y_2rBWTjRSNIW0QEg0rBoWI_Ibk-kAyjNWrDwpxzmE2CsizYYKgsHsOsUQc"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd7UWXZZUjkxXTqEcH4MNOBNUAFOvSDWlTj5pb5EdTzbj1otqZqTdG8ZDjvV5n025LFfSf2RpPKEKagm_CWgXgVGPj4n3409H2jyLNZUqjxHWTLAqJwDmivJr4ABLPPcDlLCXWV3T2eumzrlzXPE7MoKMU5WHssDDlIGyhkYxwJxwKgnrzm7_Vn_qfEE-Im9k1ALiBoDjE8FCB4Oqg-LM5J03nF-9LamDcS3h1ttL7" alt="Smiling Sunshine Cleaning Co. cleaner" width="896" height="1200" class="hero-seamless-mask h-full w-auto max-w-[100vw]" style="display: block; object-fit: contain; object-position: bottom center; color: transparent; font-size: 0;"></picture><div class="anim-badge absolute left-[10%] sm:left-[18%] bottom-[16%] bg-[#FFFFFF] rounded-xl px-2.5 py-1.5 sm:px-3.5 sm:py-2 shadow-xl flex items-center gap-2 z-30"><div class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#EAF2FB] text-[#E8691E] flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 16px;">request_quote</span></div><div class="leading-tight text-left"><span class="block text-[12px] sm:text-[14px] font-bold text-[#1B2A41]">Free Estimates</span><span class="block text-[10px] sm:text-[11px] text-[#4B5565]">Call today</span></div></div></div></div></div></div>
+<div class="relative flex-1 min-h-0 w-full overflow-hidden"><svg aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.05]" fill="none" preserveAspectRatio="none" viewBox="0 0 1200 700"><circle cx="150" cy="120" r="320" stroke="#ffffff" stroke-width="1.5"></circle><circle cx="150" cy="120" r="460" stroke="#ffffff" stroke-width="1"></circle><path d="M-80 580 Q 320 340 720 620" stroke="#ffffff" stroke-width="1.5"></path></svg><div class="hidden lg:flex max-w-[1440px] h-full mx-auto px-12 items-center justify-between relative z-10"><div class="flex flex-col items-start text-left max-w-[700px] gap-5 z-20"><p class="anim-fade-up text-[12px] uppercase tracking-[0.14em] text-[#EAF2FB] font-bold">WELCOME TO SUNSHINE CLEANING CO.</p><h1 class="anim-fade-up anim-delay-1 hero-heading-desktop text-[#FFFFFF]"><span class="block whitespace-nowrap">A Cleaner Space,</span><span class="block whitespace-nowrap text-[#FDB927]">A Brighter Day</span></h1><p class="anim-fade-up anim-delay-2 text-[16px] leading-[1.6] text-[#FFFFFF]/80 max-w-[520px]">Sunshine Cleaning Co. takes care of deep cleans, move in and move out cleans and everyday cleaning for homes and businesses in Dunlap, Illinois. Call or request your free estimate today, because spots fill fast.</p><div class="anim-fade-up anim-delay-2 flex flex-wrap items-center gap-6 text-[#FFFFFF] text-[16px] font-medium"><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Professional</span></span><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Friendly</span></span><span class="inline-flex items-center gap-2"><span class="w-5 h-5 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 14px; font-weight: 700;">check</span></span><span>Convenient</span></span></div><div class="anim-fade-up anim-delay-3 flex items-center gap-4 pt-1"><a class="inline-flex items-center gap-2 bg-[#FDB927] text-[#1B2A41] text-[15px] font-bold px-6 py-3.5 rounded-full hover:brightness-105 hover:-translate-y-0.5 transition-all duration-200" href="#contact"><span>GET A FREE ESTIMATE</span><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 18px;">arrow_forward</span></a><a class="inline-flex items-center gap-2 border-2 border-[#FFFFFF] text-[#FFFFFF] text-[15px] font-bold px-6 py-3.5 rounded-full hover:bg-[#FDB927] hover:text-[#1B2A41] hover:border-[#FDB927] hover:-translate-y-0.5 transition-all duration-200" href="tel:+13096699437"><span>CALL NOW</span><span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span></a></div></div><div class="hero-desktop-square self-end relative flex items-end justify-end shrink-0 z-10"><picture class="anim-cleaner block w-full h-full"><source media="(min-width:1024px)" srcset="images/hero-desktop.jpg"><source media="(min-width:768px)" srcset="images/hero-tablet.jpg"><img src="images/hero-mobile.jpg" alt="Smiling Sunshine Cleaning Co. cleaner" width="1792" height="2400" fetchpriority="high" decoding="async" class="hero-seamless-mask w-full h-full" style="display: block; object-fit: contain; object-position: bottom center; color: transparent; font-size: 0;"></picture><div class="anim-badge absolute left-[22%] bottom-[18%] bg-[#FFFFFF] rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-3 z-30"><div class="w-9 h-9 rounded-full bg-[#EAF2FB] text-[#E8691E] flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 18px;">request_quote</span></div><div class="leading-tight text-left"><span class="block text-[15px] font-bold text-[#1B2A41]">Free Estimates</span><span class="block text-[12px] text-[#4B5565]">Call today</span></div></div></div></div><div class="lg:hidden flex flex-col h-full w-full px-4 sm:px-8 relative z-10"><div class="shrink-0 pt-6 pb-0 flex flex-col items-start text-left gap-4"><p class="anim-fade-up text-[11px] sm:text-[12px] uppercase tracking-[0.12em] text-[#EAF2FB] font-bold">WELCOME TO SUNSHINE CLEANING CO.</p><h1 class="anim-fade-up anim-delay-1 hero-heading-mobile text-[#FFFFFF]"><span class="block md:whitespace-nowrap">A Cleaner Space,</span><span class="block md:whitespace-nowrap text-[#FDB927]">A Brighter Day</span></h1><p class="anim-fade-up anim-delay-2 text-[14px] sm:text-[15px] leading-[1.5] text-[#FFFFFF]/80 w-full">Sunshine Cleaning Co. takes care of deep cleans, move in and move out cleans and everyday cleaning for homes and businesses in Dunlap, Illinois. Call or request your free estimate today, because spots fill fast.</p><div class="hero-checks-mobile anim-fade-up anim-delay-2 flex flex-wrap items-center gap-4 sm:gap-5 text-[#FFFFFF] text-[13px] sm:text-[15px] font-medium"><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Professional</span></span><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Friendly</span></span><span class="inline-flex items-center gap-1.5"><span class="w-4 h-4 rounded-full bg-[#FDB927] text-[#1B2A41] inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 12px; font-weight: 700;">check</span></span><span>Convenient</span></span></div><div class="anim-fade-up anim-delay-3 grid grid-cols-2 gap-2.5 w-full md:max-w-[420px]"><a class="inline-flex items-center justify-center gap-1.5 bg-[#FDB927] text-[#1B2A41] text-[12px] sm:text-[14px] font-bold px-3 py-2.5 sm:py-3 rounded-full" href="#contact"><span>GET A FREE ESTIMATE</span><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 16px;">arrow_forward</span></a><a class="inline-flex items-center justify-center gap-1.5 border-2 border-[#FFFFFF] text-[#FFFFFF] text-[12px] sm:text-[14px] font-bold px-3 py-2.5 sm:py-3 rounded-full" href="tel:+13096699437"><span>CALL NOW</span><span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span></a></div></div><div class="flex-1 min-h-0 mt-6 md:mt-8 flex items-end justify-center relative"><div class="relative h-full max-w-[100vw] flex items-end justify-center"><picture class="anim-cleaner block h-full w-auto max-w-[100vw]"><source media="(min-width:1024px)" srcset="images/hero-desktop.jpg"><source media="(min-width:768px)" srcset="images/hero-tablet.jpg"><img src="images/hero-mobile.jpg" alt="Smiling Sunshine Cleaning Co. cleaner" width="1792" height="2400" fetchpriority="high" decoding="async" class="hero-seamless-mask h-full w-auto max-w-[100vw]" style="display: block; object-fit: contain; object-position: bottom center; color: transparent; font-size: 0;"></picture><div class="anim-badge absolute left-[10%] sm:left-[18%] bottom-[16%] bg-[#FFFFFF] rounded-xl px-2.5 py-1.5 sm:px-3.5 sm:py-2 shadow-xl flex items-center gap-2 z-30"><div class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#EAF2FB] text-[#E8691E] flex items-center justify-center shrink-0"><span class="material-symbols-outlined" style="font-size: 16px;">request_quote</span></div><div class="leading-tight text-left"><span class="block text-[12px] sm:text-[14px] font-bold text-[#1B2A41]">Free Estimates</span><span class="block text-[10px] sm:text-[11px] text-[#4B5565]">Call today</span></div></div></div></div></div></div>
 </div>
 <!-- Mobile/Tablet Slide-In Sidebar -->
 <div class="fixed inset-0 bg-[#111C2E]/70 z-50 hidden transition-opacity duration-300" id="mobile-sidebar-overlay"></div>
 <aside class="fixed top-0 right-0 h-full w-80 max-w-full bg-[#FFFFFF] z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 shadow-2xl" id="mobile-sidebar">
 <div>
 <div class="flex items-center justify-between pb-6 border-b border-[#EAF2FB]">
-<img alt="Sunshine Cleaning Co." class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag">
+<img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag'" alt="Sunshine Cleaning Co." class="h-12 w-12 rounded-full object-cover" src="images/logo.png">
 <button aria-label="Close navigation menu" class="p-2 rounded-full bg-[#F6F9FC] text-[#1B2A41] hover:bg-[#FDB927] transition-colors" id="mobile-menu-close">
 <span class="material-symbols-outlined">close</span>
 </button>
@@ -229,7 +235,7 @@
 <div class="relative w-full max-w-[500px] mx-auto lg:mx-0">
 <!-- Large Tall Rounded Photo -->
 <div class="rounded-[28px] overflow-hidden shadow-xl aspect-[3/4] max-h-[520px] w-full">
-<img alt="Friendly smiling cleaner wiping a sunlit window" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyZEUJDFaisfTjblSjGRRoMEp2S4btzI-yrBplqVnOhWc3gpb00hAE-IJuczBBCMtTzC8ZlaEzQclaY-HS-TzUiKIUAChmJda1htAiV-z7asv3eRZmH4uQ4RGpByYm9yd_rAYEcF0f0P1tGm6HHT-jPnxleAkNiiFpVdYSFZoKTMUS795--CavXkUixpJdCpnUixZMNwkPqR7uVgBWOySEDMMqldxXMe7htO__F9PZ">
+<img loading="lazy" onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida-public/AB6AXuDyZEUJDFaisfTjblSjGRRoMEp2S4btzI-yrBplqVnOhWc3gpb00hAE-IJuczBBCMtTzC8ZlaEzQclaY-HS-TzUiKIUAChmJda1htAiV-z7asv3eRZmH4uQ4RGpByYm9yd_rAYEcF0f0P1tGm6HHT-jPnxleAkNiiFpVdYSFZoKTMUS795--CavXkUixpJdCpnUixZMNwkPqR7uVgBWOySEDMMqldxXMe7htO__F9PZ'" alt="Friendly smiling cleaner wiping a sunlit window" class="w-full h-full object-cover" src="images/about-window.jpg">
 </div>
 <!-- Navy Rounded Badge Top-Right -->
 <div class="absolute -top-4 -right-2 sm:-right-6 bg-[#1B2A41] text-[#FFFFFF] rounded-2xl px-5 py-4 shadow-xl z-20 text-left">
@@ -238,7 +244,7 @@
 </div>
 <!-- Smaller Rounded Photo Overlapping Bottom-Right -->
 <div class="absolute -bottom-8 -right-2 sm:-right-8 w-44 h-44 sm:w-56 sm:h-56 rounded-[24px] overflow-hidden border-[6px] border-[#FFFFFF] shadow-2xl z-20">
-<img alt="Gloved hands wiping a clean white kitchen counter" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-usVezpK23xhGUHu2QSxdRzCP-3lo0E7tOckWSGSuMwAQwz4HVcEZlAq9RMBRzTSfpqZOnmkIEt_OpIdmdFf1KtD_1h-Z0H4uAJ_2Heg9_cZpqmuhkKRoLJvqjuppPzaCy8PwnAbqIyaC-ObwX-t539Ihoe-upy2cOZHhnti1OR5wRrkmYO4SD3SIAA5m423gDsrv0-_fR6PwvrYHMsk5Yf-wYMMaBw_VxhOKoA5g">
+<img loading="lazy" onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida-public/AB6AXuC-usVezpK23xhGUHu2QSxdRzCP-3lo0E7tOckWSGSuMwAQwz4HVcEZlAq9RMBRzTSfpqZOnmkIEt_OpIdmdFf1KtD_1h-Z0H4uAJ_2Heg9_cZpqmuhkKRoLJvqjuppPzaCy8PwnAbqIyaC-ObwX-t539Ihoe-upy2cOZHhnti1OR5wRrkmYO4SD3SIAA5m423gDsrv0-_fR6PwvrYHMsk5Yf-wYMMaBw_VxhOKoA5g'" alt="Gloved hands wiping a clean white kitchen counter" class="w-full h-full object-cover" src="images/about-counter.jpg">
 </div>
 </div>
 </div>
@@ -325,7 +331,7 @@
 <div class="grid grid-cols-2 lg:grid-cols-3 gap-6">
 <!-- 1. Top-left: Tall Image Card (Deep Cleans) -->
 <div class="group relative rounded-[32px] overflow-hidden min-h-[340px] lg:min-h-[380px] shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end p-6 sm:p-8">
-<img alt="Deep Cleans" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrD8aCjb2Y17dIhsrwdVd8TehVEuCgnil6NsZna6GEmcyzdFsaXQv66AyBHTusXQD0xRSNL40pHhwkUjAzDgFyBisV7CiEAFAqvvSSN5ZyZTB7xP0QsJU6lSlzpdZdVL47uxejmuYYRpSsyTzuqbnRbR_XI7pV4BCwgOoKtA2gv04w5IU7CqseDry6Ef2hzGPk3LdGF1CrSJod0XKMpRcZk1lE8hEi6kzTDLzdQ9AyPXUw">
+<img style="width:100%;height:100%;object-fit:cover;display:block;border:0;color:transparent;font-size:0" height="1473" width="1100" decoding="async" loading="lazy" alt="Deep Cleans" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="images/service-deep-cleans.jpg">
 <div class="absolute inset-0 bg-gradient-to-t from-[#1B2A41] via-[#1B2A41]/60 to-transparent"></div>
 <div class="relative z-10 text-[#FFFFFF]">
 <h3 class="text-[20px] sm:text-[24px] font-bold mb-2">Deep Cleans</h3>
@@ -352,7 +358,7 @@
 </div>
 <!-- 3. Top-right: Tall Image Card (Residential Cleaning) -->
 <div class="group relative rounded-[32px] overflow-hidden min-h-[340px] lg:min-h-[380px] shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end p-6 sm:p-8">
-<img alt="Residential Cleaning" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBzFW0dRJUe6Svmnht_9xO-FTjOvLdYCdLohbOCixuUu8SLKwXkMfuSqRpGLZDky4ZXImWNmqfUP7GcK2LNx7id2SIzFrXI4mMNZoYzvVC0cImROVSzxlgXUkJ68S9m_-9AWBRjQQJeqp84hIGTF4Fdg7RgWhJQnAMnyojQuvquKnop6mtZTR-jXAh-RjzKzzVQUz9W4J9-UkjzUYCUAMOOhJ-mizUVNSxoV4NAq6ZZ">
+<img style="width:100%;height:100%;object-fit:cover;display:block;border:0;color:transparent;font-size:0" height="1473" width="1100" decoding="async" loading="lazy" alt="Residential Cleaning" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="images/service-residential-cleaning.jpg">
 <div class="absolute inset-0 bg-gradient-to-t from-[#1B2A41] via-[#1B2A41]/60 to-transparent"></div>
 <div class="relative z-10 text-[#FFFFFF]">
 <h3 class="text-[20px] sm:text-[24px] font-bold mb-2">Residential Cleaning</h3>
@@ -379,7 +385,7 @@
 </div>
 <!-- 5. Bottom-center: Tall Image Card (Extra Duties) -->
 <div class="group relative rounded-[32px] overflow-hidden min-h-[340px] lg:min-h-[380px] shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col justify-end p-6 sm:p-8">
-<img alt="Extra Duties" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBTLgN50NIcyv2NOaInSTobyC_SrbzcCMXlbWcB4uWp5d7RARRyg-J7J42fylFx0QFAZYTgSj5YzNX4Y31fweHfpvEZvwe7XSwfgzfJw6HggKtYh1sk76dYYjeHfZQ5kDEIhR6Ot0khATbM52CXEGtuyp-hEcs7LQRyk7tg4B6SN3TwxPvKsWGSVKlJYO0bmCacDj6qesqX-TbGLywnFWRhPnL8fU3D6SOsHKX-QuLn3Q">
+<img style="width:100%;height:100%;object-fit:cover;display:block;border:0;color:transparent;font-size:0" height="1473" width="1100" decoding="async" loading="lazy" alt="Extra Duties" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="images/service-extra-duties.jpg">
 <div class="absolute inset-0 bg-gradient-to-t from-[#1B2A41] via-[#1B2A41]/60 to-transparent"></div>
 <div class="relative z-10 text-[#FFFFFF]">
 <h3 class="text-[20px] sm:text-[24px] font-bold mb-2">Extra Duties</h3>
@@ -410,7 +416,7 @@
 <!-- 3. WHY CHOOSE US (Neatify 4-Item Row) - #FFFFFF -->
 <section class="py-16 lg:py-24 px-4 md:px-12 bg-[#FFFFFF] reveal-on-scroll is-visible">
 <div class="max-w-[1440px] mx-auto">
-<div class="text-center max-w-2xl mx-auto mb-12">
+<div class="text-center max-w-4xl mx-auto mb-12">
 <div class="inline-flex items-center gap-1.5 text-[#E8691E] text-[12px] font-bold uppercase tracking-[0.14em] mb-2">
 <span class="material-symbols-outlined" style="font-size: 18px;">auto_awesome</span>
 <span>WHY CHOOSE US</span>
@@ -471,7 +477,7 @@
 <!-- Left: Large Rounded Photo with White Floating Badge -->
 <div class="lg:col-span-5 relative">
 <div class="rounded-[28px] overflow-hidden shadow-2xl h-[360px] lg:h-[520px]">
-<img alt="Smiling cleaner holding a spray bottle and folded cloth" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDdiWFqb_Fs_bz9ty9GH3-0bg30ZVnM6XNl_Lhot_MNe-13h83gcu2gTt4bVhzJU22_SOiLRWlPDb2WE1_ArogBHhhu8OPxgiul9_4ZqRLvShJThA3BVtMljN5rbFrPM9ETPIB4NNGJzPQWxHcxcFozKyeg9Web8TBIzFyTjpSiL4KAjB0kcqqfdez_akkB7JF6q8V78Ew_pa2cRz72jZoSvOr4BL1Jl54U7fs-tbZ3-Q">
+<img style="width:100%;height:100%;object-fit:cover;display:block;border:0;color:transparent;font-size:0" height="1473" width="1100" decoding="async" loading="lazy" alt="Smiling cleaner holding a spray bottle and folded cloth" class="w-full h-full object-cover" src="images/booking-cleaner.jpg">
 </div>
 <div class="absolute bottom-5 left-5 right-5 bg-[#FFFFFF] rounded-2xl p-5 shadow-xl">
 <p class="text-[16px] font-bold text-[#1B2A41] mb-1">Spots fill fast. Call for a free estimate today.</p>
@@ -561,53 +567,12 @@
 </div>
 <!-- Carousel Grid -->
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="ba-carousel">
-          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUujeugcxs1-tSKfzpel8IKddrPCSfQWvplOCxO59rTC098OCI_JgjPK1Wue5v_WlesiMX_0kvahUC8A8RqbVl1izbJ44VswV1HIPBfVAqnpxPJ5k4us7P_KfCF5IktC8RG2JC_hLB9v435wHEkqk2iqVYzNH5vzF6HDtJ9ew1WDa_dLPnMYB0g1qmF-Vs8frS9_6Ps6q74Di2uWg45SlVlBsx34wI1iqYLpkUFasTqQ" alt="Bathroom Sink &amp; Faucet After" class="absolute inset-0 w-full h-full object-cover">
-            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCP1Nz67sv_xfyxFaDZA9wFObDXou5hBSuZYYFerVCTgm1Ly0-7OBBNZ8vNljE366_Z5JCRdJ3SmZBkGm4NUL8MCxlRSvq45OmwXel2MQjlK5UfmHLdLmuOk2ZlK80rTuhVQGMApw0-pUsI2GmttT7icdm-9fLBjKMvWEOTGkKwzZJUkVtKVZpPo_2tZtA_lGTfwBgtCdFgix7csGuFxdcqWTbkcHTR55EeCgxEv7C3VA" alt="Bathroom Sink &amp; Faucet Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
-            </div>
-            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
-            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
-            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
-              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
-                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
-              </div>
-            </div>
-          </div>
-        
-          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAT6JCBOCPEd27LjsLFe67QUb6fUGKUKO32irJbynJCIucg1HdOXM0tjq1M8TE2_478v12BQGNe5YJ_ciHBpflC3D9FasuaHaT_UCkxX-modJsxttsxanDf0MrN0z_f8aocBmj8W_bmfpfG5Jv2v4IYiir4nR-sQ4MeKLikMy8u6BgwT0ZVlO3TlniW2Q3SoYCOMatLM3NWYWzO_gdLeEIDCKBHv-AZYiMO0fZogNFm8Q" alt="Oven Interior After" class="absolute inset-0 w-full h-full object-cover">
-            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFLidEKgb59AJJzh_WS77RaFKLNzG5zvnBqIKs7oihMTl6_HX_-1NkJcYwH-i7pbSm7Sa-GzT9-yj0yNp3EqLCH5CeFudfi0lnHJ1dKI9O0vICXPTtQ72T3saKFFWcEiu-0uGj1e8fF_eI0VYqAd4Ojy-W0XH03lMBJCyZdFEeS9BYFfD93TTiyPP_0tHCytYKoPePNxl8-3S8-08DVPfC9m4yLToTjarGCPiyFdAIFA" alt="Oven Interior Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
-            </div>
-            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
-            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
-            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
-              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
-                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
-              </div>
-            </div>
-          </div>
-        
-          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNnvWXhJrMkoIGhz9qil_9W8iHB48wMf46mWP_IVrj9vGr7c28Wt4KlxjFDytVkTNpB7Gv0SbEoiNb_74tm5jRU2h-MF74co1gXwDwEqBwQfG4Nnr0BxnH1DIz-2oWJtLID_auUi7mSleZSxxbZKq_YmMK-a53_jCodyuAH7HQBiSA0DsnUjHlgQsMzJLsCCzzJRzuN5uuDTCEKxgSFXqyRuHZO96mTPJtUxYxP_jxIQ" alt="Kitchen Stovetop After" class="absolute inset-0 w-full h-full object-cover">
-            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBVKtc2BoAYiRXfRsiR6Hoj5uKkndASHngtK_jWFC_Vqt7dQrgWBH9PE4_0LJfBqc2_r3R3Re_YIaJX2xpm1bTRfUeuOvHrh2Gg6EVCHH8F-NaUO2JcWBp-ZNq1pbQRLVQh14zWuAyp9P8bpDvQvfcritAlUx8UW0bBjYJDrbFBhjqo3kWjJkPSDut_wTDVjvhiOoc77VColku1zVQEhnilHjbaOzqF-wbYpx39olJmA" alt="Kitchen Stovetop Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
-            </div>
-            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
-            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
-            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
-              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
-                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
-              </div>
-            </div>
-          </div>
-        </div>
+</div>
 </div>
 </section>
 <!-- 6. HOW IT WORKS - #1B2A41 -->
 <section class="relative py-16 lg:py-24 px-4 md:px-12 bg-[#1B2A41] text-[#FFFFFF] overflow-hidden reveal-on-scroll is-visible" id="process">
-<img alt="Cleaner standing in a bright clean home" class="absolute inset-0 w-full h-full object-cover opacity-20" src="https://lh3.googleusercontent.com/aida/ALJJyrBThYxT6fLNrMAVA_k8kEp6i7Pg7sGXijc2WZyuihO-vRWL1cj2Jw_XR1pbCQdh-8KLJPUzuuHixoSl3VsmbzGd9mB-zmamKcBAXqcbOXDjdGP-cU2CvIiHmZr3nbV8Hr60pjbcNj9Z4hV-nYyxot77NBW-vyBZXtaLFK9SvrNUsyLcCxhr4AoqG1XrCVIkGrxLoCEObWGCB3i3Tji9PND7LzS0DE-oEkGtJ2gqJcgIaw">
+<img decoding="async" loading="lazy" alt="Cleaner standing in a bright clean home" class="absolute inset-0 w-full h-full object-cover opacity-20" style="object-position: 50% 12%;" src="images/process-bg.jpg">
 <div class="relative z-10 max-w-[1440px] mx-auto">
 <div class="text-center max-w-2xl mx-auto mb-14">
 <div class="inline-flex items-center gap-1.5 text-[#FDB927] text-[12px] font-bold uppercase tracking-wider mb-2">
@@ -657,7 +622,7 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 <!-- Left Image + Floating Badge -->
 <div class="lg:col-span-5 relative">
-<img alt="Smiling cleaner in a bright clean living room" class="w-full h-80 md:h-96 object-cover rounded-xl shadow-lg" src="https://lh3.googleusercontent.com/aida/ALJJyrDdiWFqb_Fs_bz9ty9GH3-0bg30ZVnM6XNl_Lhot_MNe-13h83gcu2gTt4bVhzJU22_SOiLRWlPDb2WE1_ArogBHhhu8OPxgiul9_4ZqRLvShJThA3BVtMljN5rbFrPM9ETPIB4NNGJzPQWxHcxcFozKyeg9Web8TBIzFyTjpSiL4KAjB0kcqqfdez_akkB7JF6q8V78Ew_pa2cRz72jZoSvOr4BL1Jl54U7fs-tbZ3-Q">
+<img height="1473" width="1100" decoding="async" loading="lazy" alt="Smiling cleaner in a bright clean living room" class="w-full h-80 md:h-96 object-cover rounded-xl shadow-lg" style="object-position: 50% 14%;" src="images/testimonial-cleaner.jpg">
 <div class="absolute bottom-4 left-4 bg-[#FFFFFF] rounded-xl p-4 shadow-xl flex items-center gap-3">
 <div class="flex text-[#FDB927]">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1; font-size: 20px;">star</span>
@@ -685,7 +650,7 @@
             </p>
 <div class="flex items-center justify-between">
 <div class="flex items-center gap-3">
-<img alt="Sarah M." class="w-12 h-12 rounded-full object-cover" id="testi-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrCorNoqVDppuHtQyEEwRN30_SeCCiyIB7IdPofgtOnLD8V7220Jmdu0oAwIaHAm78qpbrjStHUL-YYwmHwKEhjebJlHB2dcqeaN-NtFWonahhOKzkFd7JQAe2lAVOP84Bn9yx7gjrd99vfXWNnJa1i3OHDbYtJsN6gFQ9-b9fYbhRtRXp7mhlewfwSSMfnTTdfQnZv_Uw1QZGTJvP6GJBjGGi97sPFNMh7Djgil-4D1">
+<span class="relative inline-flex w-12 h-12 shrink-0 rounded-full overflow-hidden bg-[#FDB927] text-[#1B2A41] items-center justify-center font-bold text-[16px]" id="testi-avatar-wrap"><span id="testi-initials" class="absolute inset-0 flex items-center justify-center">SM</span><img alt="Sarah M." id="testi-avatar" src="images/avatar-sarah.jpg" width="48" height="48" decoding="async" class="absolute inset-0 w-12 h-12 rounded-full object-cover" onerror="this.style.display='none'"></span>
 <div>
 <h4 class="text-[18px] font-bold text-[#1B2A41]" id="testi-name">Sarah M.</h4>
 <span class="text-[14px] text-[#4B5565]" id="testi-service">Deep Clean</span>
@@ -745,9 +710,7 @@
 </div>
 </div>
 <!-- Right: Embedded Google Map -->
-<div class="lg:col-span-7 h-[280px] lg:h-[380px] rounded-[24px] overflow-hidden shadow-md">
-<iframe class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Terra+Vista,+Dunlap,+IL+61614&amp;output=embed" title="Sunshine Cleaning Co. Location in Dunlap, IL"></iframe>
-</div>
+<div class="lg:col-span-7 h-[280px] lg:h-[380px] rounded-[24px] overflow-hidden shadow-md relative"><img loading="lazy" src="images/map.jpg" alt="Map of Terra Vista, Dunlap, IL 61614"><div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center gap-3 z-10"><div class="bg-[#FFFFFF] rounded-xl px-4 py-2.5 shadow-lg flex items-center gap-2 text-[#1B2A41] text-[14px] font-semibold"><span class="material-symbols-outlined text-[#1B2A41]" style="font-size: 18px;">location_on</span><span>Terra Vista, Dunlap, IL 61614</span></div><a class="inline-flex items-center gap-1.5 bg-[#FDB927] text-[#1B2A41] text-[14px] font-bold px-4 py-2.5 rounded-full shadow-lg hover:brightness-105 transition-all" href="https://www.google.com/maps/search/?api=1&amp;query=Terra+Vista+Dunlap+IL+61614" target="_blank" rel="noopener noreferrer"><span>Open in Google Maps</span><span class="material-symbols-outlined" style="font-size: 16px;">open_in_new</span></a></div></div>
 </div>
 </section>
 <!-- 9. FOOTER - #1B2A41 & #111C2E -->
@@ -756,7 +719,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
 <!-- Brand -->
 <div class="space-y-4">
-<img alt="Sunshine Cleaning Co." class="w-20 h-20 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag">
+<img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida-public/AB6AXuAvAoyXG-Lq2VPy67VtvXmoxdbDlDm22xOCm4WBtZuZpgwt2BZX6xme6AlUMBrvjfo7aF0T7Xb5MqJXM3OmflyiyoEiFTcI1IG3iCTsAIsTsVOX61rV33ttrsuQ5m3qGZ-8IS2H4DGWerrFSImG_4kTL-fs8-4H_ca2iuKJH-0pDKCKEZiu1EQI7bCrxUEHcQM-01WkywUK9a5A41iJxzFVxRoKDX1qM0Ofp__AoqJDqAc6oARmJqsEag'" alt="Sunshine Cleaning Co." class="w-20 h-20 rounded-full object-cover" src="images/logo.png">
 <p class="text-[14px] text-[#EAF2FB]">
             Local, reliable cleaning you can count on.
           </p>
@@ -842,25 +805,37 @@
     overlay.addEventListener('click', () => toggleSidebar(false));
     navLinks.forEach(link => link.addEventListener('click', () => toggleSidebar(false)));
 
-    // 2. Sticky #1B2A41 Navbar on Scroll
+    // 2. Sticky Navbar: becomes fixed only AFTER the navbar has scrolled out of view.
+    // #navbar-slot keeps the navbar's original space, so the hero layout/image never changes size.
     const mainNavbar = document.getElementById('main-navbar');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 80) {
+    const navbarSlot = document.getElementById('navbar-slot');
+    let navTicking = false;
+    function updateNavbar() {
+      navTicking = false;
+      const slotBottom = navbarSlot.getBoundingClientRect().bottom + window.scrollY;
+      const stick = window.scrollY > slotBottom;
+      const isFixed = mainNavbar.classList.contains('fixed');
+      if (stick && !isFixed) {
         mainNavbar.classList.add('fixed', 'top-0', 'left-0', 'right-0', 'shadow-lg');
         mainNavbar.classList.remove('relative');
-      } else {
+      } else if (!stick && isFixed) {
         mainNavbar.classList.remove('fixed', 'top-0', 'left-0', 'right-0', 'shadow-lg');
         mainNavbar.classList.add('relative');
       }
-    });
+    }
+    window.addEventListener('scroll', () => {
+      if (!navTicking) { navTicking = true; requestAnimationFrame(updateNavbar); }
+    }, { passive: true });
+    window.addEventListener('resize', updateNavbar);
+    updateNavbar();
 
-    // 3. Before & After Gallery Carousel + Draggable Divider
+    // 3. Before & After Gallery Carousel (one HD split image per card)
     const baData = [
-      { before: "https://lh3.googleusercontent.com/aida/ALJJyrCP1Nz67sv_xfyxFaDZA9wFObDXou5hBSuZYYFerVCTgm1Ly0-7OBBNZ8vNljE366_Z5JCRdJ3SmZBkGm4NUL8MCxlRSvq45OmwXel2MQjlK5UfmHLdLmuOk2ZlK80rTuhVQGMApw0-pUsI2GmttT7icdm-9fLBjKMvWEOTGkKwzZJUkVtKVZpPo_2tZtA_lGTfwBgtCdFgix7csGuFxdcqWTbkcHTR55EeCgxEv7C3VA", after: "https://lh3.googleusercontent.com/aida/ALJJyrAUujeugcxs1-tSKfzpel8IKddrPCSfQWvplOCxO59rTC098OCI_JgjPK1Wue5v_WlesiMX_0kvahUC8A8RqbVl1izbJ44VswV1HIPBfVAqnpxPJ5k4us7P_KfCF5IktC8RG2JC_hLB9v435wHEkqk2iqVYzNH5vzF6HDtJ9ew1WDa_dLPnMYB0g1qmF-Vs8frS9_6Ps6q74Di2uWg45SlVlBsx34wI1iqYLpkUFasTqQ", label: "Bathroom Sink & Faucet" },
-      { before: "https://lh3.googleusercontent.com/aida/ALJJyrAFLidEKgb59AJJzh_WS77RaFKLNzG5zvnBqIKs7oihMTl6_HX_-1NkJcYwH-i7pbSm7Sa-GzT9-yj0yNp3EqLCH5CeFudfi0lnHJ1dKI9O0vICXPTtQ72T3saKFFWcEiu-0uGj1e8fF_eI0VYqAd4Ojy-W0XH03lMBJCyZdFEeS9BYFfD93TTiyPP_0tHCytYKoPePNxl8-3S8-08DVPfC9m4yLToTjarGCPiyFdAIFA", after: "https://lh3.googleusercontent.com/aida/ALJJyrAT6JCBOCPEd27LjsLFe67QUb6fUGKUKO32irJbynJCIucg1HdOXM0tjq1M8TE2_478v12BQGNe5YJ_ciHBpflC3D9FasuaHaT_UCkxX-modJsxttsxanDf0MrN0z_f8aocBmj8W_bmfpfG5Jv2v4IYiir4nR-sQ4MeKLikMy8u6BgwT0ZVlO3TlniW2Q3SoYCOMatLM3NWYWzO_gdLeEIDCKBHv-AZYiMO0fZogNFm8Q", label: "Oven Interior" },
-      { before: "https://lh3.googleusercontent.com/aida/ALJJyrCBVKtc2BoAYiRXfRsiR6Hoj5uKkndASHngtK_jWFC_Vqt7dQrgWBH9PE4_0LJfBqc2_r3R3Re_YIaJX2xpm1bTRfUeuOvHrh2Gg6EVCHH8F-NaUO2JcWBp-ZNq1pbQRLVQh14zWuAyp9P8bpDvQvfcritAlUx8UW0bBjYJDrbFBhjqo3kWjJkPSDut_wTDVjvhiOoc77VColku1zVQEhnilHjbaOzqF-wbYpx39olJmA", after: "https://lh3.googleusercontent.com/aida/ALJJyrCNnvWXhJrMkoIGhz9qil_9W8iHB48wMf46mWP_IVrj9vGr7c28Wt4KlxjFDytVkTNpB7Gv0SbEoiNb_74tm5jRU2h-MF74co1gXwDwEqBwQfG4Nnr0BxnH1DIz-2oWJtLID_auUi7mSleZSxxbZKq_YmMK-a53_jCodyuAH7HQBiSA0DsnUjHlgQsMzJLsCCzzJRzuN5uuDTCEKxgSFXqyRuHZO96mTPJtUxYxP_jxIQ", label: "Kitchen Stovetop" },
-      { before: "https://lh3.googleusercontent.com/aida/ALJJyrA7PO4K8wQ-Uxa2HnOqK7wg1Txcl7N3BSKf9JDMIRTa2ml92Elf3jGRthIMNJPpNXcJhT8S1VTW36tqnVZkZR3mG_IPxAb_mY301cQL2ok3pX9rTlolpAkc4p0dG3a63sV0IzvOHj6QQanEA3cZK1hwa7zS1nObfsRgxZT4QNR6rdcufKhHN-IYN9YF-2lMG7RhwYTrMCvxB-ddBaOn0grfWs8PMWIlTFSsIUHjzeY87A", after: "https://lh3.googleusercontent.com/aida/ALJJyrBeKOBv178LQlGasogUpM7j95z9nhx1PJO6Rc_hWJqkcR2URteBLO00MLdonUPXVOh7JLUYIn1bQwYTAmcaB_icGh0KNBAzR8b3cgt9b9mXXG0FZ5SegakemADBsjYGA3Wl_dXbA5L6z9RGF-GogLoeabV6TsaGs2LdbkVPy7LA7oVFRyEIXRSi3d1_NVN-2dbd2-T2my0Azyc6RIM9-eaFzelmjyNcHHZeA35bqCjbYA", label: "Shower Glass" },
-      { before: "https://lh3.googleusercontent.com/aida/ALJJyrBqqOr8h4IKyhvxhWRyCmlIfuT1_STRtpmwcNX44U82mENs2pxkWNFPlRY-kOuV_4sojX7am0elRTLCTdNWqiVJh48XqdrXszOzcD_IpBgGBtXkVShKKOGujO4MGoLbxmbV1qzwoBLxNl1hgWuHtZJ2HRN08ExHeHwU0x39pRToHF6885vngaULCtDXiTGeYZP09o-xDDQA9rqQvDovLm-LJpxlrUlAi1ba4psgIw2SCQ", after: "https://lh3.googleusercontent.com/aida/ALJJyrANSpTnXSJAQmTax_dO745oi5qmUjqWXFnlS9MrCIZmU6mhfEIyJxl3NJ2kveHLn0bwOXbFPa18Dl_jznR_NmItWr-b09EQq9MvJ0zVNjBCds65TTvxcI4MuAL02k1qNyVckisd1N-NLuT_F1mTI87Cqk3OCXi5xAuBk4P-YRy42lDQPUJBKIgWGxui1Uks81yzuPNyaEH6ziqF7aCNoMhZtLoK-qg3_TACAF5kornkgA", label: "Empty Room" }
+      { label: "Bathroom Sink & Faucet", before: "images/ba-sink-before.jpg", after: "images/ba-sink-after.jpg", y: 60 },
+      { label: "Oven Interior", before: "images/ba-oven-before.jpg", after: "images/ba-oven-after.jpg", y: 50 },
+      { label: "Kitchen Stovetop", before: "images/ba-stovetop-before.jpg", after: "images/ba-stovetop-after.jpg", y: 52 },
+      { label: "Shower Glass", before: "images/ba-shower-before.jpg", after: "images/ba-shower-after.jpg", y: 50 },
+      { label: "Empty Room", before: "images/ba-empty-room-before.jpg", after: "images/ba-empty-room-after.jpg", y: 55 }
     ];
     let baStart = 0;
     const baCarousel = document.getElementById('ba-carousel');
@@ -871,50 +846,87 @@
       return 1;
     }
 
+    let baRenderedCount = 0;
+
     function renderBaCarousel() {
       const count = getVisibleCount();
+      baRenderedCount = count;
       let html = '';
       for (let i = 0; i < count; i++) {
         const item = baData[(baStart + i) % baData.length];
         html += `
-          <div class="ba-slider-container relative h-96 rounded-xl overflow-hidden shadow-lg group select-none">
-            <img src="${item.after}" alt="${item.label} After" class="absolute inset-0 w-full h-full object-cover">
-            <div class="ba-before-wrap absolute inset-0 overflow-hidden" style="width: 50%;">
-              <img src="${item.before}" alt="${item.label} Before" class="absolute inset-0 w-full h-full object-cover max-w-none" style="width: 100%; min-width: 100%;">
-            </div>
-            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10">Before</span>
-            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10">After</span>
-            <div class="ba-handle absolute top-0 bottom-0 w-1 bg-[#FFFFFF] z-20 cursor-ew-resize" style="left: 50%;">
-              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-md flex items-center justify-center">
-                <span class="material-symbols-outlined" style="font-size: 18px;">drag_indicator</span>
+          <div class="ba-slider-container relative aspect-[2/3] rounded-xl overflow-hidden shadow-lg bg-[#EAF2FB] cursor-ew-resize focus:outline-none focus-visible:ring-4 focus-visible:ring-[#FDB927]" style="--pos:50%" role="slider" tabindex="0" aria-label="${item.label} before and after comparison. Use left and right arrow keys." aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img src="${item.after}" alt="${item.label} after cleaning" width="545" height="1473" decoding="async" draggable="false" class="absolute inset-0 w-full h-full object-cover pointer-events-none" style="object-position:50% ${item.y}%">
+            <img src="${item.before}" alt="${item.label} before cleaning" width="545" height="1473" decoding="async" draggable="false" class="ba-before-img absolute inset-0 w-full h-full object-cover pointer-events-none" style="object-position:50% ${item.y}%; clip-path: inset(0 calc(100% - var(--pos)) 0 0);">
+            <span class="absolute top-3 left-3 bg-[#1B2A41]/90 text-[#FFFFFF] text-[12px] font-bold px-3 py-1 rounded-full z-10 pointer-events-none">Before</span>
+            <span class="absolute top-3 right-3 bg-[#FDB927] text-[#1B2A41] text-[12px] font-bold px-3 py-1 rounded-full z-10 pointer-events-none">After</span>
+            <div class="ba-handle absolute top-0 bottom-0 z-20 w-0.5 bg-white shadow-[0_0_6px_rgba(0,0,0,0.4)] pointer-events-none" style="left:var(--pos)">
+              <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-[#FDB927] text-[#1B2A41] shadow-lg border-2 border-white flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-size: 22px;">compare_arrows</span>
               </div>
+            </div>
+            <div class="absolute inset-x-0 bottom-0 z-10 px-4 pt-10 pb-3 bg-gradient-to-t from-[#1B2A41]/80 to-transparent pointer-events-none">
+              <span class="text-[#FFFFFF] text-[15px] font-bold">${item.label}</span>
             </div>
           </div>
         `;
       }
       baCarousel.innerHTML = html;
-
-      document.querySelectorAll('.ba-slider-container').forEach(container => {
-        const beforeWrap = container.querySelector('.ba-before-wrap');
-        const handle = container.querySelector('.ba-handle');
-        let dragging = false;
-
-        const updatePos = (clientX) => {
-          const rect = container.getBoundingClientRect();
-          let pct = ((clientX - rect.left) / rect.width) * 100;
-          pct = Math.max(5, Math.min(95, pct));
-          beforeWrap.style.width = pct + '%';
-          handle.style.left = pct + '%';
-        };
-
-        handle.addEventListener('mousedown', () => dragging = true);
-        handle.addEventListener('touchstart', () => dragging = true, { passive: true });
-        window.addEventListener('mouseup', () => dragging = false);
-        window.addEventListener('touchend', () => dragging = false);
-        container.addEventListener('mousemove', (e) => { if (dragging) updatePos(e.clientX); });
-        container.addEventListener('touchmove', (e) => { if (dragging) updatePos(e.touches[0].clientX); }, { passive: true });
-      });
     }
+
+    // Drag / touch / keyboard handling (event delegation, survives re-render)
+    (function initBaSliders() {
+      let active = null;
+      const setPos = (el, pct) => {
+        pct = Math.max(0, Math.min(100, pct));
+        el.style.setProperty('--pos', pct + '%');
+        el.setAttribute('aria-valuenow', Math.round(pct));
+      };
+      const fromEvent = (el, e) => {
+        const r = el.getBoundingClientRect();
+        return ((e.clientX - r.left) / r.width) * 100;
+      };
+      baCarousel.addEventListener('pointerdown', (e) => {
+        const el = e.target.closest('.ba-slider-container');
+        if (!el) return;
+        active = { el, startX: e.clientX, startY: e.clientY, id: e.pointerId, dragging: e.pointerType === 'mouse' };
+        if (active.dragging) {
+          el.setPointerCapture(e.pointerId);
+          setPos(el, fromEvent(el, e));
+        }
+      });
+      baCarousel.addEventListener('pointermove', (e) => {
+        if (!active || e.pointerId !== active.id) return;
+        if (!active.dragging) {
+          // touch: only take over when movement is mostly horizontal (lets page scroll vertically)
+          const dx = Math.abs(e.clientX - active.startX), dy = Math.abs(e.clientY - active.startY);
+          if (dx > 6 && dx > dy) {
+            active.dragging = true;
+            try { active.el.setPointerCapture(e.pointerId); } catch (_) {}
+          } else return;
+        }
+        setPos(active.el, fromEvent(active.el, e));
+      });
+      const end = (e) => {
+        if (!active || e.pointerId !== active.id) return;
+        // simple tap on touch: jump handle to tapped spot
+        if (!active.dragging && e.type === 'pointerup') setPos(active.el, fromEvent(active.el, e));
+        active = null;
+      };
+      baCarousel.addEventListener('pointerup', end);
+      baCarousel.addEventListener('pointercancel', end);
+      baCarousel.addEventListener('keydown', (e) => {
+        const el = e.target.closest('.ba-slider-container');
+        if (!el) return;
+        const cur = parseFloat(el.getAttribute('aria-valuenow')) || 50;
+        let next = null;
+        if (e.key === 'ArrowLeft') next = cur - 5;
+        else if (e.key === 'ArrowRight') next = cur + 5;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = 100;
+        if (next !== null) { e.preventDefault(); setPos(el, next); }
+      });
+    })();
 
     document.getElementById('ba-prev').addEventListener('click', () => {
       baStart = (baStart - 1 + baData.length) % baData.length;
@@ -924,7 +936,7 @@
       baStart = (baStart + 1) % baData.length;
       renderBaCarousel();
     });
-    window.addEventListener('resize', renderBaCarousel);
+    window.addEventListener('resize', () => { if (getVisibleCount() !== baRenderedCount) renderBaCarousel(); });
     renderBaCarousel();
 
     // 4. Testimonials Rotator
@@ -933,18 +945,21 @@
         quote: '"The team left our home spotless. The kitchen and bathrooms look brand new, and the whole visit was easy and friendly."',
         name: "Sarah M.",
         service: "Deep Clean",
-        avatar: "https://lh3.googleusercontent.com/aida/ALJJyrCorNoqVDppuHtQyEEwRN30_SeCCiyIB7IdPofgtOnLD8V7220Jmdu0oAwIaHAm78qpbrjStHUL-YYwmHwKEhjebJlHB2dcqeaN-NtFWonahhOKzkFd7JQAe2lAVOP84Bn9yx7gjrd99vfXWNnJa1i3OHDbYtJsN6gFQ9-b9fYbhRtRXp7mhlewfwSSMfnTTdfQnZv_Uw1QZGTJvP6GJBjGGi97sPFNMh7Djgil-4D1"
+        initials: "SM",
+        avatar: "images/avatar-sarah.jpg"
       },
       {
         quote: '"We booked a move out clean and it was done carefully and on time. Every room was ready for the next tenant."',
         name: "James R.",
         service: "Move Out Clean",
+        initials: "JR",
         avatar: "https://lh3.googleusercontent.com/aida/ALJJyrCWfB-jv2-lxFxIYY6ileGXmGvdkvu0DBLqr7gylyoyFnMZFuaNVcvWGyGDI4VpHbx5E5tDVAFDCaTw-C0mC2ClLZdAsoKKeT944J22qBrp20dcPXSVraqowMNmEFhijKGm6WR_Bu_XJilE_VkvK7xByhg-muwnnWhr3zeHsuwiq3jgevI7g769qg6yqudZPhMl05_Y0gaiy9Ets4ilAUP4mqt-5pejXDJ8XkcCFO9TIw"
       },
       {
         quote: '"Our office has never looked better. Reliable, polite and very thorough every single time."',
         name: "Karen L.",
         service: "Commercial Cleaning",
+        initials: "KL",
         avatar: "https://lh3.googleusercontent.com/aida/ALJJyrCVTU80knyd8EgBGbfiwT8vIdA5QJbFCdUkoVyCDOE0bensCIJNJGHkP7TpVLHNlcZrzrWYWDzXKvulD_dCw1wSU6fhqhJ98j7ATmiXlsrLKfKzPWJkB6xIWgZdLl93PGbpWDr_og9uUL7osYrGpBmKKVZl1521cQIIg_d_vBSnyagiiTEuxZb6vnIxUs4wAfricFrk7yV4BdwrmyB8v1yIrYMWvx9tTQN7_fyIpZ2YJw"
       }
     ];
@@ -954,7 +969,12 @@
       document.getElementById('testi-quote').textContent = testiData[i].quote;
       document.getElementById('testi-name').textContent = testiData[i].name;
       document.getElementById('testi-service').textContent = testiData[i].service;
-      document.getElementById('testi-avatar').src = testiData[i].avatar;
+      const av = document.getElementById('testi-avatar');
+      document.getElementById('testi-initials').textContent = testiData[i].initials;
+      av.alt = testiData[i].name;
+      av.style.display = '';
+      av.onerror = () => { av.style.display = 'none'; };
+      av.src = testiData[i].avatar;
     }
     document.getElementById('testi-prev').addEventListener('click', () => setTesti((testiIdx - 1 + testiData.length) % testiData.length));
     document.getElementById('testi-next').addEventListener('click', () => setTesti((testiIdx + 1) % testiData.length));
@@ -975,4 +995,6 @@
 
 
 
-<grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration></body></html>
+<grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration>
+
+</body></html>
