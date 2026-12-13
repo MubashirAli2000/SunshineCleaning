@@ -116,15 +116,43 @@
     .hero-ring-spin {
       animation: spinSlow 45s linear infinite;
     }
-    .reveal-on-scroll {
+    /* ===== Scroll animations (elements are tagged with data-rv by JS) ===== */
+    html [data-rv] {
       opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+      transition: opacity 0.9s cubic-bezier(.22,.8,.3,1) var(--d, 0ms), transform 0.9s cubic-bezier(.22,.8,.3,1) var(--d, 0ms);
+      will-change: opacity, transform;
     }
-    .reveal-on-scroll.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    html [data-rv="up"]    { transform: translateY(40px); }
+    html [data-rv="left"]  { transform: translateX(-70px); }
+    html [data-rv="right"] { transform: translateX(70px); }
+    html [data-rv="zoom"]  { transform: translateY(46px) scale(0.93); }
+    html [data-rv="pop"]   { transform: scale(0.4) rotate(-6deg); transition-timing-function: cubic-bezier(.34,1.56,.64,1); }
+    html [data-rv].rv-in   { opacity: 1; transform: none; }
+    @media (max-width: 1023px) {
+      html [data-rv="left"], html [data-rv="right"] { transform: translateY(40px); }
     }
+    /* slow "settle" zoom on big photos */
+    [data-kb] { transform: scale(1.18); transition: transform 1.8s cubic-bezier(.2,.7,.2,1) 0.1s; }
+    .rv-in [data-kb] { transform: scale(1); }
+    /* sparkle on section eyebrow icons, pop on feature icons */
+    @keyframes sparkleIn { 0% { transform: scale(0) rotate(-180deg); opacity: 0; } 60% { transform: scale(1.35) rotate(15deg); opacity: 1; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+    @keyframes iconPop { 0% { transform: scale(0); } 70% { transform: scale(1.18); } 100% { transform: scale(1); } }
+    .rv-in[class*="uppercase"] .material-symbols-outlined { animation: sparkleIn 0.9s cubic-bezier(.34,1.56,.64,1) 0.35s both; }
+    .rv-in > [class*="w-12"][class*="h-12"] { animation: iconPop 0.7s cubic-bezier(.34,1.56,.64,1) 0.3s both; }
+    /* refresh animations for dynamic content */
+    @keyframes softIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    .soft-in { animation: softIn 0.55s cubic-bezier(.22,.8,.3,1) both; }
+    .ba-slider-container { animation: softIn 0.6s cubic-bezier(.22,.8,.3,1) both; }
+    /* scroll progress bar + back to top */
+    #scroll-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, #FDB927, #E8691E); pointer-events: none; }
+    #back-to-top { overflow: hidden; position: fixed; right: 18px; bottom: 18px; z-index: 45; width: 48px; height: 48px; border-radius: 9999px; background: #FDB927; color: #1B2A41; border: 2px solid #fff; box-shadow: 0 8px 22px rgba(27,42,65,.35); display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; transform: translateY(20px) scale(.8); pointer-events: none; transition: opacity .35s ease, transform .35s cubic-bezier(.34,1.56,.64,1), background .2s; }
+    #back-to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+    #back-to-top:hover { background: #E8691E; color: #fff; transform: translateY(-4px); }
+    @media (prefers-reduced-motion: reduce) {
+      html [data-rv], [data-kb] { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .soft-in, .ba-slider-container { animation: none !important; }
+    }
+    @media print { html [data-rv] { opacity: 1 !important; transform: none !important; } [data-kb] { transform: none !important; } }
     @keyframes navSlideDown { from { transform: translateY(-100%); } to { transform: translateY(0); } }
     #main-navbar.fixed { animation: navSlideDown 0.3s ease-out; }
     .ba-slider-container {
@@ -975,19 +1003,130 @@
       av.style.display = '';
       av.onerror = () => { av.style.display = 'none'; };
       av.src = testiData[i].avatar;
+      const swapEls = ['testi-quote', 'testi-name', 'testi-service'].map(id => document.getElementById(id));
+      swapEls.forEach((el, k) => { el.classList.remove('soft-in'); void el.offsetWidth; el.style.animationDelay = (k * 70) + 'ms'; el.classList.add('soft-in'); });
     }
     document.getElementById('testi-prev').addEventListener('click', () => setTesti((testiIdx - 1 + testiData.length) % testiData.length));
     document.getElementById('testi-next').addEventListener('click', () => setTesti((testiIdx + 1) % testiData.length));
 
-    // 5. Scroll Reveal
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-        }
-      });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+    // 5. Scroll animations
+    (function initScrollAnimations() {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // --- scroll progress bar + back-to-top button (always on) ---
+      const bar = document.createElement('div');
+      bar.id = 'scroll-progress';
+      bar.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(bar);
+      const topBtn = document.createElement('button');
+      topBtn.id = 'back-to-top';
+      topBtn.setAttribute('aria-label', 'Back to top');
+      topBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size:26px;">arrow_upward</span>';
+      topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+      document.body.appendChild(topBtn);
+      let barTicking = false;
+      function updateBar() {
+        barTicking = false;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+        topBtn.classList.toggle('show', window.scrollY > 700);
+      }
+      window.addEventListener('scroll', () => { if (!barTicking) { barTicking = true; requestAnimationFrame(updateBar); } }, { passive: true });
+      updateBar();
+
+      if (reduce || !('IntersectionObserver' in window)) return;
+
+      // --- tag elements to animate ---
+      const targets = [];
+      const tag = (el, type, delay) => {
+        if (!el || el.hasAttribute('data-rv')) return;
+        el.setAttribute('data-rv', type || 'up');
+        el.style.setProperty('--d', (delay || 0) + 'ms');
+        targets.push(el);
+      };
+      const stagger = (list, type, step, base) => {
+        [...list].forEach((el, i) => tag(el, type, (base || 0) + Math.min(i, 7) * (step || 100)));
+      };
+
+      try {
+        document.querySelectorAll('body > section').forEach(sec => {
+          const wrap = sec.querySelector(':scope > div');
+          if (!wrap) return;
+
+          // Section header (centered block, or the gallery's split header)
+          const head = [...wrap.children].find(c => c.querySelector('h2') && !c.classList.contains('grid'));
+          if (head) {
+            if (head.classList.contains('text-center')) {
+              stagger(head.children, 'up', 110);
+            } else {
+              const parts = [...head.children];
+              if (parts[0]) stagger(parts[0].children, 'up', 110);
+              if (parts[1]) tag(parts[1], 'left', 350);
+            }
+          }
+
+          // Grids
+          wrap.querySelectorAll(':scope > .grid').forEach(grid => {
+            const kids = [...grid.children];
+            const twoCol = /lg:grid-cols-12/.test(grid.className);
+            if (twoCol && kids.length === 2) {
+              tag(kids[0], 'left', 0);
+              if (sec.id === 'about') stagger(kids[1].children, 'up', 120, 150);
+              else tag(kids[1], 'right', 150);
+            } else {
+              stagger(kids, 'zoom', 110);
+            }
+          });
+
+          // Gallery slider block
+          const ba = sec.querySelector('#ba-carousel');
+          if (ba) tag(ba, 'up', 200);
+
+          // Big photos settle in (slow zoom-out)
+          sec.querySelectorAll('[data-rv="left"] [class*="overflow-hidden"] > img').forEach(img => img.setAttribute('data-kb', ''));
+
+          // Floating badges / cards pop in
+          sec.querySelectorAll('[class*="absolute"][class*="rounded-2xl"], [class*="absolute"][class*="border-[6px]"], [class*="absolute"][class*="bottom-4"][class*="left-4"], [class*="absolute"][class*="bottom-5"][class*="left-5"]').forEach(el => tag(el, 'pop', 650));
+
+          // Eyebrow labels get the sparkle (class .rv-in on the label itself)
+          sec.querySelectorAll('[class*="inline-flex"][class*="uppercase"]').forEach(el => tag(el, 'up', 0));
+        });
+
+        // Testimonial photo (plain <img>, not inside overflow wrapper)
+        document.querySelectorAll('img[alt^="Smiling cleaner in a bright"]').forEach(img => {
+          const col = img.closest('[data-rv]');
+          if (!col) tag(img, 'left', 0);
+        });
+
+        // Footer
+        const footerGrid = document.querySelector('footer .grid');
+        if (footerGrid) stagger(footerGrid.children, 'up', 120);
+        const footerBottom = document.querySelector('footer > div > div:not(.grid)');
+        if (footerBottom) tag(footerBottom, 'up', 200);
+      } catch (err) {
+        console.warn('Scroll animation setup failed, showing content normally', err);
+        document.querySelectorAll('[data-rv]').forEach(el => el.removeAttribute('data-rv'));
+        return;
+      }
+
+      // --- reveal on scroll ---
+      const onReveal = (entries, obs) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          obs.unobserve(el);
+          el.classList.add('rv-in');
+          const delay = parseInt(el.style.getPropertyValue('--d')) || 0;
+          // hand control back to the element's own hover/transition styles once finished
+          setTimeout(() => { el.removeAttribute('data-rv'); el.style.removeProperty('--d'); }, delay + 1200);
+        });
+      };
+      // main observer triggers a bit before the element is fully in view;
+      // footer items sit at the very end of the page, so they use no bottom margin
+      const observer = new IntersectionObserver(onReveal, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      const footerObserver = new IntersectionObserver(onReveal, { threshold: 0.1 });
+      targets.forEach(el => (el.closest('footer') ? footerObserver : observer).observe(el));
+    })();
   </script>
 
 
